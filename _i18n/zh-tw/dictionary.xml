@@ -7425,11 +7425,6 @@
   <block id="661e48e3ddcb4ee665d58f7e5e1c6681" category="list-text">來源和目的地叢集使用 ONTAP 儲存設備後端搭配 SnapMirror 複寫。不支援 Azure NetApp Files 和其他非 ONTAP 後端。請參閱 <block ref="670bdb44a12521f652832ff70a2b48a9" category="inline-link-macro-rx"></block>。</block>
   <block id="ef284a298a0c724678206bb6ba103de7" category="list-text">來源應用程式上存在快照排程（<block ref="460d2880d85882a9c98985b9b97c15f8" prefix=" " category="inline-code"></block> 大於 1）。</block>
   <block id="5de50c48c56db2fa0806da49412703bd" category="section-title">識別快照</block>
-  <block id="1a157faa616e61a92bf557ba68abe72c" category="paragraph">每個快照都有一個完成時間，因此您可以選擇所需的時間點。</block>
-  <block id="0ac971abb32150cb232a1abb0082f500" category="list-text">在來源叢集上，列出快照：</block>
-  <block id="2394dfdac35ebd284555d0101e404df3" category="list-text">找到要容錯移轉到的快照。使用 <block ref="369e101dc6bf4c62661cf5aa4b24d2c8" prefix=" " category="inline-code"></block> 值選擇時間點。</block>
-  <block id="8480a49548657339b304ce0f98735b0b" category="list-text">取得該快照的歸檔路徑：</block>
-  <block id="5ca06174a57c94edb13ef971d48bd2af" category="list-text">記錄路徑的最後一部分，即最後一個斜線之後的所有內容。這部分是 _basename_。例如：</block>
   <block id="d4e5a5e14e40c7d660cb667ba2083dda" category="admonition">使用基本名稱，而不是快照自訂資源的名稱。</block>
   <block id="e8b0579b405ef1127f2cff3c747506d8" category="paragraph">記錄所選快照的基本名稱。</block>
   <block id="295f97215fb39c0acd113fe01d547678" category="section-title">容錯移轉至選定的快照</block>
@@ -7954,4 +7949,13 @@
   <block id="0bb25bc3cf1d0c26ca853353a2dd7109" category="paragraph">systemctl start trident</block>
   <block id="f2f8542f9f112ea6545bf028e893aadc" category="paragraph">systemctl status trident</block>
   <block id="4e7dcfae0cbac5529245e0641c2da2e4" category="paragraph">請勿升級到 Trident 26.10.0。在啟動過程中，Trident 節點 Pod 可能會分離仍在使用的磁碟區。受影響的 Pod 可能會失敗並顯示錯誤 <block ref="8307b5796c66c457d6a138b37abe40c5" prefix=" " category="inline-code"></block>。此問題已在 Trident 26.10.1 中修復。請改為升級到 Trident 26.10.1 或更新版本。</block>
+  <block id="79c2ec5d9abadd1928864428c124fbf6" category="paragraph">每個快照都有一個完成時間。在來源叢集上使用<block ref="0f12ee5c9f1dd90158580f1c292b0d37" prefix=" " category="inline-code"></block>或使用 CLI 來取得其歸檔路徑。</block>
+  <block id="9cf75acdd1d73c0ba1f192ebd7c1af71" category="admonition">當來源叢集停機或快照自訂資源無法使用時，請使用 CLI。在目的地叢集或任何具有來源 AppVault 的叢集上執行命令。</block>
+  <block id="5d4b81a0f1df6afa40e2dcbfe2ecdd96" category="open-title">使用 kubectl</block>
+  <block id="4f058c5bfefb1ec708b6b944c62f9a4d" category="paragraph">在來源叢集上使用 <block ref="0f12ee5c9f1dd90158580f1c292b0d37" prefix=" " category="inline-code"></block> 來取得歸檔路徑。</block>
+  <block id="ad5d0860ae49b0980945c7619f60967c" category="list-text">在來源叢集上，列出快照並附註您所需快照的<block ref="369e101dc6bf4c62661cf5aa4b24d2c8" prefix=" " category="inline-code"></block>：</block>
+  <block id="3cc16137e98111ef3413864a0173b086" category="list-text">取得其歸檔路徑：</block>
+  <block id="875a912cbb29f994f1b2176315627605" category="paragraph">使用 Trident Protect CLI 取得歸檔路徑。在目的地叢集或任何具有來源 AppVault 的叢集上，列出快照。<block ref="87fb568bfdc633ffd5dee0f22cb4606c" prefix=" " category="inline-code"></block> 是完成時間，而 <block ref="5ffb5f0d0de78321df46fc7c93ca64a3" prefix=" " category="inline-code"></block> 是歸檔路徑。</block>
+  <block id="a912c0a1c642f7dc58bec8536841ad2b" category="admonition">來源應用程式的 AppVault CR 必須存在於執行命令的叢集上，且您的環境必須能夠連線至 AppVault CR 中定義的物件儲存桶。如果網路限制導致無法存取，請從叢集上的 pod 內執行 CLI。</block>
+  <block id="d9f64db02c827452abb5970dc13d7416" category="paragraph">基本名稱是指路徑中最後一個斜線之後的所有內容。例如：</block>
 </blocks>

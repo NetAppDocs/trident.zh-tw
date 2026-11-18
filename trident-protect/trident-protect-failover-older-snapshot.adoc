@@ -30,33 +30,56 @@ CAUTION: 容錯移轉至較舊的快照會導致 ONTAP SnapMirror 刪除目的�
 [[identify-the-snapshot]]
 == 識別快照
 
-每個快照都有一個完成時間，因此您可以選擇所需的時間點。
+每個快照都有一個完成時間。在來源叢集上使用 `kubectl`或使用 CLI 來取得其歸檔路徑。
 
-.步驟
-. 在來源叢集上，列出快照：
+
+NOTE: 當來源叢集停機或快照自訂資源無法使用時，請使用 CLI。在目的地叢集或任何具有來源 AppVault 的叢集上執行命令。
+
+[role="tabbed-block"]
+====
+.使用 kubectl
+--
+在來源叢集上使用  `kubectl` 來取得歸檔路徑。
+
+. 在來源叢集上，列出快照並附註您所需快照的 `completionTimestamp`：
 +
 [source, console]
 ----
 kubectl get snapshots -n my-app-namespace
 ----
-. 找到要容錯移轉到的快照。使用  `completionTimestamp` 值選擇時間點。
-. 取得該快照的歸檔路徑：
+. 取得其歸檔路徑：
 +
 [source, console]
 ----
 kubectl get snapshots <snapshot_name> -n my-app-namespace -o jsonpath='{.status.appArchivePath}'
 ----
-. 記錄路徑的最後一部分，即最後一個斜線之後的所有內容。這部分是 _basename_。例如：
-+
+
+
+--
+.使用CLI
+--
+使用 Trident Protect CLI 取得歸檔路徑。在目的地叢集或任何具有來源 AppVault 的叢集上，列出快照。 `TIMESTAMP` 是完成時間，而  `PATH` 是歸檔路徑。
+
+[source, console]
+----
+tridentctl-protect get appvaultcontent <source_appvault_name> \
+--app <app_name> \
+--show-resources snapshot \
+--show-paths
+----
+
+NOTE: 來源應用程式的 AppVault CR 必須存在於執行命令的叢集上，且您的環境必須能夠連線至 AppVault CR 中定義的物件儲存桶。如果網路限制導致無法存取，請從叢集上的 pod 內執行 CLI。
+
+--
+====
+基本名稱是指路徑中最後一個斜線之後的所有內容。例如：
+
 [listing]
 ----
 20231114173500_schedule-20231114173500_f8df8bd3-a727-4a14-b954-9666aa618b55
 ----
-+
 
 NOTE: 使用基本名稱，而不是快照自訂資源的名稱。
-
-
 
 .結果
 記錄所選快照的基本名稱。

@@ -12,7 +12,7 @@ summary: 使用 Trident 搭配 Amazon FSX for NetApp ONTAP 、您可以確保在
 
 
 [role="lead"]
-https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/what-is-fsx-ontap.html["Amazon FSX for NetApp ONTAP 產品"^] 是一項完全託管的 AWS 服務，可執行由 NetApp ONTAP 儲存作業系統提供支援的檔案系統。它提供 ONTAP 的功能、效能和管理能力，同時兼具 AWS 的可擴充性和營運簡易性。檔案系統是 Amazon FSx 中的主要資源，類似於內部部署的 ONTAP 叢集。每個檔案系統包含一個或多個儲存虛擬機器（SVM），每個 SVM 包含一個或多個用於儲存檔案和目錄的磁碟區。這種整合使得在 Amazon Elastic Kubernetes Service（EKS）中執行的 Kubernetes 叢集能夠為區塊和檔案工作負載佈建由 ONTAP 支援的持續磁碟區。
+https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/what-is-fsx-ontap.html["Amazon FSX for NetApp ONTAP 產品"^] 是一項完全代管的 AWS 服務，可執行由 NetApp ONTAP 儲存作業系統驅動的檔案系統。它提供 ONTAP 的功能、效能和管理，同時兼具 AWS 的擴充性和操作簡便性。檔案系統是 Amazon FSx 中的主要資源，類似於內部部署的 ONTAP 叢集。每個檔案系統包含一個或多個儲存設備虛擬機器（SVM），每個 SVM 包含一個或多個儲存檔案和目錄的磁碟區。這種整合使自行管理的 Kubernetes 叢集、Amazon Elastic Kubernetes Service（EKS）叢集和自行管理的 OpenShift 叢集能夠為區塊和檔案工作負載資源配置由 ONTAP 支援的持續性磁碟區。
 
 
 
@@ -21,7 +21,7 @@ https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/what-is-fsx-ontap.html["Amazon
 
 除了link:../trident-get-started/requirements.html["Trident 需求"]、若要將適用於 ONTAP 的 FSX 與 Trident 整合、您還需要：
 
-* 現有的Amazon EKS叢集或自行管理的Kubernetes叢集、已安裝「kubecll」。
+* 已安裝 `kubectl`的現有自行管理 Kubernetes 叢集或 Amazon EKS 叢集，或是已安裝 `oc`的自行管理 OpenShift 叢集。
 * 可從叢集工作節點存取的現有 Amazon FSX for NetApp ONTAP 檔案系統和儲存虛擬機器（ SVM ）。
 * 已準備好的工作節點 link:worker-node-prep.html["NFS或iSCSI"]。
 +
@@ -40,6 +40,11 @@ NOTE: 請務必遵循Amazon Linux和Ubuntu所需的節點準備步驟 https://do
 ** 使用支援SMB磁碟區 `ontap-nas` 僅限驅動程式。
 ** Trident EKS 附加元件不支援 SMB Volume 。
 ** Trident 僅支援掛載到在 Windows 節點上執行的 Pod 的 SMB 磁碟區。詳情請參閱 link:worker-node-prep.html#prepare-to-provision-smb-volumes["準備配置SMB磁碟區"]。
+
+
+* 自行管理 OpenShift 叢集：
++
+** 對於建議的 Trident 整合（使用 AWS Secrets Manager 機密作為 FSx for ONTAP 憑證），OpenShift 上的 Trident 控制器 pod 必須在將 `hostNetwork`設定為 `true`的情況下執行。
 
 
 * 在 Trident 24.02 之前、在已啟用自動備份的 Amazon FSX 檔案系統上建立的磁碟區、無法由 Trident 刪除。若要在 Trident 24.02 或更新版本中避免此問題、請在 AWS FSX for ONTAP 的後端組態檔案中指定 `fsxFilesystemID`、 AWS `apiRegion`、 AWS `apikey` 和 AWS `secretKey` 。

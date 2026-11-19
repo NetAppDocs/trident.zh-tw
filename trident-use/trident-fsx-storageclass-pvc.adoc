@@ -19,10 +19,20 @@ summary: 使用 Trident 搭配 Amazon FSX for NetApp ONTAP 、您可以確保在
 [[create-a-storageclass-object]]
 == 建立 StorageClass 物件
 
-當您為 FSx for ONTAP 建立 StorageClass 時，Trident 將自動建立後端組態。
+當您為 FSx for ONTAP 建立 StorageClass 時，Trident 可以自動建立後端組態。
+
+若要手動設定儲存設備後端，請參閱 <<create-a-kubernetes-storageclass-without-automatic-backend-configuration>> 以取得分別建立 Trident 後端與 StorageClass 的說明。
 
 
-NOTE: 如果您想要手動設定儲存後端，請參閱<<create-a-kubernetes-storageclass-without-automatic-backend-configuration>>章節，瞭解如何分別建立 Trident 後端和儲存類別。
+NOTE: 在 OpenShift 上，您必須分別建立 Trident 後端和 StorageClass。
+
+
+
+==== 了解自動後端組態的運作方式
+
+Trident 從 StorageClass 定義中派生後端配置。當您套用 StorageClass 時，Trident 會驗證必要的參數、建立後端，並使用狀態標記 StorageClass。
+
+Trident 只會建立一次 VolumeSnapshotClass。Trident 會為後續的 StorageClasses 重複使用相同的 VolumeSnapshotClass。
 
 
 
@@ -42,7 +52,7 @@ NOTE: 如果您想要手動設定儲存後端，請參閱<<create-a-kubernetes-s
 | 「torageDriverName」 | 是的 | 字串 | Trident 儲存驅動程式（例如、 `ontap-nas` 或  `ontap-san`） 
 
 
-| `credentialsName` | 是的 | 字串 | 包含 FSx for ONTAP 憑證的 Kubernetes Secret 名稱 
+| `credentialsName` | 是的 | 字串 | 包含 FSx for ONTAP 憑證的 Kubernetes Secret 或 AWS Secrets Manager secret ARN 的名稱 
 |===
 
 
@@ -193,14 +203,6 @@ metadata:
 
 
 
-==== 了解自動後端組態的運作方式
-
-Trident 從 StorageClass 定義中派生後端配置。當您套用 StorageClass 時，Trident 會驗證必要的參數、建立後端，並使用狀態標記 StorageClass。
-
-Trident 只會建立一次 VolumeSnapshotClass。Trident 會為後續的 StorageClasses 重複使用相同的 VolumeSnapshotClass。
-
-
-
 [[create-the-trident-backend]]
 === 建立 Trident 後端
 
@@ -219,11 +221,14 @@ metadata:
   namespace: trident
 spec:
   version: 1
+  defaults:
+    skipRecoveryQueue: "true"
   storageDriverName: ontap-nas
   backendName: tbc-ontap-nas
   svm: svm-name
   aws:
     fsxFilesystemID: fs-xxxxxxxxxx
+    apiRegion: us-west-2
   credentials:
     name: "arn:aws:secretsmanager:us-west-2:xxxxxxxx:secret:secret-name"
     type: awsarn
@@ -243,13 +248,16 @@ spec:
   },
   "spec": {
     "version": 1,
+    "defaults": {
+      "skipRecoveryQueue": "true"
+    },
     "storageDriverName": "ontap-nas",
     "backendName": "tbc-ontap-nas",
     "svm": "svm-name",
     "aws": {
-      "fsxFilesystemID": "fs-xxxxxxxxxx"
+      "fsxFilesystemID": "fs-xxxxxxxxxx",
+      "apiRegion": "us-west-2"
     },
-    "managementLIF": null,
     "credentials": {
       "name": "arn:aws:secretsmanager:us-west-2:xxxxxxxx:secret:secret-name",
       "type": "awsarn"
@@ -314,7 +322,6 @@ Kubectl get tbc -n trident
 [listing]
 ----
 NAME                         BACKEND NAME         BACKEND UUID                           PHASE   STATUS
-
 backend-tbc-ontap-nas        tbc-ontap-nas        933e0071-66ce-4324-b9ff-f96d916ac5e9   Bound   Success
 ----
 
@@ -341,6 +348,9 @@ kind: StorageClass
 metadata:
   name: ontap-gold
 provisioner: csi.trident.netapp.io
+allowVolumeExpansion: true
+reclaimPolicy: Delete
+volumeBindingMode: Immediate
 parameters:
   backendType: "ontap-nas"
   provisioningType: "thin"
@@ -448,7 +458,6 @@ kubectl get sc basic-csi
 ----
 NAME         PROVISIONER             AGE
 basic-csi    csi.trident.netapp.io   15h
-
 ----
 
 

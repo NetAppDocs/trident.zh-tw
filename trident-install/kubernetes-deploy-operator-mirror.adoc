@@ -81,7 +81,7 @@ Trident 安裝程式套件包含部署 Trident 營運商和安裝 Trident 所需
 
 [listing]
 ----
-wget https://github.com/NetApp/trident/releases/download/v26.10.0/trident-installer-26.10.1.tar.gz
+wget https://github.com/NetApp/trident/releases/download/v26.10.1/trident-installer-26.10.1.tar.gz
 tar -xf trident-installer-26.10.1.tar.gz
 cd trident-installer
 ----

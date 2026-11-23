@@ -149,7 +149,7 @@ NOTE: 例如、如果在儲存控制器上旋轉CHAP機密、而網路失去連�
 ----
 sudo sed -i 's/^\(node.session.auth.chap_algs\).*/\1 = MD5/' /etc/iscsi/iscsid.conf
 ----
-* 當使用搭配 iSCSI PV 執行 RHEL/Red Hat Enterprise Linux CoreOS （ RHCOS ）的工作節點時，請在 StorageClass 中指定 `discard` mountOption 以執行內嵌空間回收。請參閱 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/managing_file_systems/discarding-unused-blocks_managing-file-systems["Red Hat 說明文件"^]。
+* 當使用執行 RHEL/Red Hat Enterprise Linux CoreOS（RHCOS）的工作節點並搭配 iSCSI PV 時，請在StorageClass 中指定 `discard` mountOption 以執行即時空間回收。請參閱 https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/managing_file_systems/discarding-unused-blocks_managing-file-systems["Red Hat 說明文件"^]。
 * 確保您已升級至最新版本 `multipath-tools` 。
 
 
@@ -389,7 +389,7 @@ WARNING: Trident 會修改此 `ctrl_device_tmo`值、確保 NVMe 在故障時不
 
 使用作業系統的命令來安裝FC工具。
 
-* 當使用搭配 FC PV 執行 RHEL/Red Hat Enterprise Linux CoreOS （ RHCOS ）的工作節點時，請在 StorageClass 中指定 `discard` mountOption 以執行內嵌空間回收。請參閱 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/managing_file_systems/discarding-unused-blocks_managing-file-systems["Red Hat 說明文件"^]。
+* 當使用執行 RHEL/Red Hat Enterprise Linux CoreOS（RHCOS）的工作節點並搭配 FC PVs 時，請在  `discard` StorageClass 中指定 mountOption 以執行即時空間回收。請參閱 https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/managing_file_systems/discarding-unused-blocks_managing-file-systems["Red Hat 說明文件"^]。
 
 
 [role="tabbed-block"]

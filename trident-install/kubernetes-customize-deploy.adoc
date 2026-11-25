@@ -76,11 +76,11 @@ WARNING: `spec.namespace`在中指定 `TridentOrchestrator`、表示安裝 Tride
 
 
 | `k8sTimeout`  a| 
-Kubernetes 操作逾時。
+Kubernetes 操作逾時時間，以秒為單位的整數表示。
 
 
 NOTE: 這 `k8sTimeout`參數僅適用於Trident安裝。
-| `180sec` 
+| `180` 
 
 
 | `silenceAutosupport` | 請勿將 AutoSupport 套裝組合傳送至 NetApp
@@ -148,7 +148,12 @@ NOTE: 從 OpenShift 4.19 開始，此功能支援的最低Trident版本為 25.06
 
 
 | `enableConcurrency`  a| 
-啟用並行 Trident 控制器作業，以提高處理量。如需支援驅動程式的詳細資訊，請參閱連結：https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。
+啟用並行 Trident 控制器作業，以提高處理量。
+
+
+WARNING: 您必須在 Trident 安裝期間或更新現有部署時明確啟用此選項。
+
+如需支援驅動程式的詳細資訊，請參閱連結： https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。
 | `enableCOSI` 
 
 

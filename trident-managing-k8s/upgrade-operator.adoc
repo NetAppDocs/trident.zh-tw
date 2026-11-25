@@ -22,7 +22,7 @@ summary: 您可以使用操作員輕鬆升級現有的 Trident 安裝。
 您可以從叢集範圍的Trident操作員安裝升級到另一個叢集範圍的Trident操作員安裝。所有Trident版本都使用叢集範圍的運算元。
 
 
-NOTE: 若要從使用命名空間範圍運算子（ 20.07 至 20.10 版）安裝的 Trident 升級、請使用 Trident 的升級指示link:../earlier-versions.html["您已安裝的版本"]。
+NOTE: 若要從使用命名空間範圍運算子安裝的 Trident（版本 20.07 至 20.10）進行升級，請使用適用於您已安裝的 Trident 版本的升級說明。
 
 .關於這項工作
 Trident 提供一個套件檔案、可讓您用來安裝運算子、並為 Kubernetes 版本建立相關的物件。

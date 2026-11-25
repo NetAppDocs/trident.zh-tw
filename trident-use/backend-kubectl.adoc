@@ -144,7 +144,9 @@ MVIP、適用於SolidFire 採用租戶認證的不含用戶身分證明的叢集
 | ONTAP  a| 
 用戶端權限金鑰
  a| 
-用戶端私密金鑰的Base64編碼值。用於憑證型驗證
+用戶端私密金鑰的 Base64 編碼值。用於憑證型驗證。
+
+使用憑證型驗證時，除了透過 `spec.credentials`參照此 Secret 之外，還請在 `TridentBackendConfig` 規格中加入 `clientCertificate`參數。若使用受信任的 CA，也請在後端規格中加入 `trustedCACertificate`。如需詳細資訊，請參閱link:ontap-san-prep.html#enable-certificate-based-authentication["啟用基於憑證的身份驗證"]。
 
 
 

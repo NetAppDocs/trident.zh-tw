@@ -213,6 +213,13 @@ Snapshot 保留百分比，預設為「」接受 ONTAP 預設值
 
 
 
+| `cloneSplitDelay`  a| 
+在快照刪除期間，Trident 開始拆分保持快照繁忙狀態的 Clone 之前等待的秒數。預設值為  `86400` 秒（24 小時）。如果設定為預設值或更高，當 ONTAP 傳回「快照繁忙」錯誤時，Trident 將套用指數退避，初始時間為 5 分鐘，上限為 1 小時；在指定時間間隔內重試不會呼叫 ONTAP。低於  `86400` 時，Trident 會在每次 CSI 重試時呼叫 ONTAP，且不使用退避機制。
+ a| 
+`86400`
+
+
+
 | 加密  a| 
 在新磁碟區上啟用NetApp Volume Encryption（NVE）；預設為「假」。必須在叢集上授權並啟用NVE、才能使用此選項。
 

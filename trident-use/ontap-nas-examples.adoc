@@ -190,10 +190,16 @@ NOTE: 當 SVM 中的彙總列表更新時，Trident 會自動輪詢 SVM 來更�
 | 「PlitOnClone」 | 建立複本時、從其父複本分割複本 | "假" 
 
 
+| `cloneSplitDelay` | 在快照刪除期間，Trident 開始拆分保持快照繁忙狀態的 Clone 之前等待的秒數。預設值為  `86400` 秒（24 小時）。如果設定為預設值或更高，當 ONTAP 傳回「快照繁忙」錯誤時，Trident 將套用指數退避，初始時間為 5 分鐘，上限為 1 小時；在指定時間間隔內重試不會呼叫 ONTAP。低於  `86400` 時，Trident 會在每次 CSI 重試時呼叫 ONTAP，且不使用退避機制。 | `86400` 
+
+
 | 加密 | 在新 Volume 上啟用 NetApp Volume Encryption (NVE)；預設為 `false`。必須在叢集上取得 NVE 授權並啟用，才能使用此選項。如果後端已啟用 NAE，則在 Trident 中資源配置的任何 Volume 都會啟用 NAE。如需詳細資訊，請參閱：link:../trident-reco/security-reco.html["Trident 如何與 NVE 和 NAE 搭配運作"]。 | "假" 
 
 
 | 「分層政策」 | 分層原則以使用「無」 |  
+
+
+| `skipRecoveryQueue` | 刪除磁碟區時，繞過儲存中的復原佇列，立即刪除磁碟區。 | `""` 
 
 
 | 「unixPermissions」 | 新磁碟區的模式 | "777" 表示 NFS 磁碟區； SMB 磁碟區為空的（不適用） 

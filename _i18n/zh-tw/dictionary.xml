@@ -596,7 +596,6 @@
   <block id="5f4dcc3b5aa765d61d8327deb882cf99" category="paragraph">密碼</block>
   <block id="4d3fd9a7ab4c84b857fc26b2633237d0" category="paragraph">連線至叢集/ SVM的密碼。用於認證型驗證</block>
   <block id="19dce7ac7f5290fc8fa218ad0c858df5" category="paragraph">用戶端權限金鑰</block>
-  <block id="8c5e8d4f9acf9295e1a96feef0c0b516" category="paragraph">用戶端私密金鑰的Base64編碼值。用於憑證型驗證</block>
   <block id="039e9d80fa53ba861c06b590ba3f9d34" category="paragraph">chap使用 者名稱</block>
   <block id="a7128cd45d4a277fe5c6ed6f6c4238f7" category="paragraph">傳入使用者名稱。如果useCHAP=true則需要。適用於「ONTAP-SAN」和「ONTAP-san經濟」</block>
   <block id="f9d0dc78b203f2c1106dc0c7d58a5397" category="paragraph">chapInitiator機密</block>
@@ -981,7 +980,6 @@
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="doc">安全性</block>
   <block id="f40aef657c875e42158050f63dcfbb6f" category="section-title">使用CHAP驗證搭配ONTAP 使用支援SAN的功能</block>
   <block id="d4e0ad8fd8e11d87eb431051692db344" category="section-title">使用CHAP驗證NetApp HCI 搭配不景和SolidFire 不景的後端</block>
-  <block id="ba09ee47d11962c1ccd13d7e1f10e6c5" category="doc">較早版本的文件</block>
   <block id="5ff3faebb0ff710340bdbee89a4667ad" category="doc">與營運者一起升級</block>
   <block id="4ab464bddccdcbc36fab4cea802025f9" category="list-text">從資訊清單建立「TridentOrchestrator」CRD。</block>
   <block id="2a21586f7990f8cb0f8951cd2ef7bc3b" category="doc">使用tridentctl進行升級</block>
@@ -1306,7 +1304,6 @@
   <block id="0821431aba133adbfa7fa0ca1781eedd" category="list-text">除非集合體是每個資源配置要求的唯一集合體、否則無法同時配置多個支援區。ONTAP FlexGroup</block>
   <block id="db5eb84117d06047c97c9a0191b5fffe" category="doc">支援</block>
   <block id="7d0ee6fed10d3d4e5c9ee496729ab519" category="sidebar">版本資訊</block>
-  <block id="93168a8084b3e838d2932c4734bd234e" category="sidebar">舊版</block>
   <block id="312b0dc38b01ff32c1b2f5f81ee1ab2d" category="sidebar">與Trident營運者一起部署</block>
   <block id="386307d41b3f4169a1e6e046a727cdd2" category="sidebar">與Trident營運者一起升級</block>
   <block id="81a123ccab93cd947289b672b0e50348" category="sidebar">示範教學課程</block>
@@ -2040,7 +2037,6 @@
   <block id="c1fd85851a162222ab0690383666bd47" category="paragraph"><block ref="05b6053c41a2130afd6fc3b158bda4e6" prefix="" category="inline-code"></block></block>
   <block id="bf0a8b77dbb95465376fb2cfec90b422" category="paragraph"><block ref="76bb7251da6a3c88e629c03a402b9d15" prefix="" category="inline-code"></block></block>
   <block id="1dedbfd605df8b562acc8f759a8e9acc" category="list-text">執行的Kubernetes叢集 <block ref="229e1052bb9ecd8cf2680d6f44691174" category="inline-link-macro-rx"></block></block>
-  <block id="17c5eeb01739643b5aef94fe18b6c849" category="paragraph">您可以使用版本選取器、在最新版本與前四個版本之間瀏覽、或使用下列連結。</block>
   <block id="2122a8acb599837078e6b76436e892c4" category="list-text">Kubernetes 1.27 現在支援 Trident 。升級Kubernetes之前先升級Trident。</block>
   <block id="38a0b9f59e6fe23e1617dc0e78498afe" category="section-title">強制分離的詳細資料</block>
   <block id="20c0c9efee2da2645ec0eefaf3c75d8c" category="inline-link-macro">Kubernetes ：非正常節點關機</block>
@@ -2322,7 +2318,6 @@
   <block id="33ab2c3f94452baf7f17dab03982edfb" category="paragraph">之後<block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> 更新後、營運者會處理更新並修補現有安裝。這可能會觸發建立新的 Pod 、以據此修改安裝。</block>
   <block id="ac0482b416d6b2d907db760f79e018a7" category="example-title">&lt;strong&gt; 的重新安裝過程 &lt;/strong&gt;</block>
   <block id="6429305365094c29848a93a6d17a7f53" category="list-text">https://github.com/NetApp/trident/tree/master/trident-installer/sample-input[sample INPUT ^] 目錄包含 https://github.com/NetApp/trident/blob/master/trident-installer/sample-input/storage-class-samples/storage-class-basic.yaml.templ 等範例<block ref="9abb8c7777ddb413820ee07d5d93aa4a" prefix="[" category="inline-code"></block>^] 和連結： https://github.com/NetApp/trident/blob/master/trident-installer/sample-input/storage-class-samples/storage-class-bronze-default.yaml<block ref="69ae2d9a6d831af7488e53fec053b77e" prefix="[" category="inline-code"></block>^]。</block>
-  <block id="2251733916a92fc0c61d943165128928" category="inline-link-macro">舊版</block>
   <block id="7bd3bf704987c7c25848acd94f0e499d" category="list-text">使用<block ref="8dd3e3fab389d3d56b4dbea697d52e91" prefix=" " category="inline-code"></block> 檢查 Pod 。</block>
   <block id="672218727121432fb7209f42c6a00514" category="list-text"><block ref="672218727121432fb7209f42c6a00514" category="inline-link-macro-rx"></block></block>
   <block id="a81c3a8630da0b8548245caae368a3c2" category="inline-link-macro">瞭解營運商升級工作流程</block>
@@ -2352,7 +2347,6 @@
   <block id="55f6e2744208ccefe34f3e05ced2c988" category="section-title">解除安裝 Helm 安裝</block>
   <block id="99dec4df69ba043a5eb3118e1e0b364e" category="section-title">解除安裝<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 安裝</block>
   <block id="3ef75911ec16a9d0ba70cfd4e68dcb71" category="section-title">升級手動安裝</block>
-  <block id="b0e74afe1fdeb605b5c47b501c43b71b" category="inline-link-macro">您已安裝的版本</block>
   <block id="eb7a4fa3d9aff7ec5b23abb8b82d516b" category="paragraph">Trident 提供一個套件檔案、可讓您用來安裝運算子、並為 Kubernetes 版本建立相關的物件。</block>
   <block id="613909529798c8a2543da8e954e5d742" category="section-title">從升級<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 安裝至 Trident 操作員</block>
   <block id="9142b40107d9c5a0b86ef0ce8c25a88b" category="paragraph">您可以從升級至最新版的Trident運算子<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 安裝：現有的後端和 PVC 將會自動提供使用。</block>
@@ -2931,18 +2925,6 @@
   <block id="284bb2f9d2596017aa72985df760fdb3" category="list-text">如果僅使用後端範圍的 igroup （自 2004 年 23 日起已過時）、 iSCSI 自我修復將會針對 SCSI 匯流排中的確切 LUN ID 啟動 SCSI 重新掃描。</block>
   <block id="0d6cf1de077f00140ee25c03f94e4805" category="list-text">如果混合使用每個節點的 igroup 和後端範圍的 igroup 、 iSCSI 自我修復將會啟動 SCSI 重新掃描、以取得 SCSI 匯流排中的確切 LUN ID 。</block>
   <block id="472039bf3422ff2697dba6fc9fdd57d8" category="inline-link-macro">Trident 支援生命週期</block>
-  <block id="c45d9c1b397ff706a7a39c069930c677" category="inline-link">Trident 24.06</block>
-  <block id="d0fd12656eeec63fe137c83181c17c0b" category="list-text"><block ref="d0fd12656eeec63fe137c83181c17c0b" category="inline-link-rx"></block></block>
-  <block id="45d1e500370372fc7e76e110b5aff92d" category="inline-link">Trident 24.02</block>
-  <block id="b735f50352c31f80267e7a6fc57ce804" category="list-text"><block ref="b735f50352c31f80267e7a6fc57ce804" category="inline-link-rx"></block></block>
-  <block id="b4dfeb42b5c9816777494eeb7a772461" category="inline-link">Trident 23.10</block>
-  <block id="55cad0455da7cf59434d9f8ff225c39b" category="list-text"><block ref="55cad0455da7cf59434d9f8ff225c39b" category="inline-link-rx"></block></block>
-  <block id="8806d0d5f26e8a704b5d26c076c531bd" category="inline-link">Trident 23.07</block>
-  <block id="9c74a4e8266dd7e50d12a159c32d6b10" category="list-text"><block ref="9c74a4e8266dd7e50d12a159c32d6b10" category="inline-link-rx"></block></block>
-  <block id="3a4e6f76b26aa8878f5798aba052777c" category="inline-link">Trident 23.04</block>
-  <block id="5bff8eb1dea519dd15a076031fa9f288" category="list-text"><block ref="5bff8eb1dea519dd15a076031fa9f288" category="inline-link-rx"></block></block>
-  <block id="5382f4fbc3622ef143d9ddbe033351ab" category="inline-link">Trident 23.01</block>
-  <block id="a9425b076f0cf301dc3a2d77e67816ca" category="list-text"><block ref="a9425b076f0cf301dc3a2d77e67816ca" category="inline-link-rx"></block></block>
   <block id="c48696f9d5a5a881f7f2f08fd40ce424" category="summary">尋找有關安裝、設定、升級及疑難排解 Trident 的常見問題集解答。</block>
   <block id="d9aca3de44ae0828dd89d53663e6e4c8" category="section-title">Trident 的發行頻率為何？</block>
   <block id="d68e1eab03012de1cfe733b0e5a56e0a" category="paragraph">從 24.02 版開始、 Trident 每四個月發佈一次： 2 月、 6 月和 10 月。</block>
@@ -3279,7 +3261,6 @@
   <block id="424054df70ee64ca6c70f04f668acb1e" category="paragraph">Tridentctl 支援類似 kubectl 的外掛程式。如果外掛程式二進位檔案名稱遵循「 &lt;plugin&gt; 」配置、則 Tridentctl 會偵測外掛程式、且二進位檔案位於列出 PATH 環境變數的資料夾中。所有偵測到的外掛程式都會列在 tridentctl 說明的外掛程式區段中。或者、您也可以在 enviornment 變數 TRIDENTCTL_plugin_path 中指定外掛程式資料夾來限制搜尋（例如：<block ref="d8923b227a7eb64a54abbd6aa4ee0f6d" prefix=" " category="inline-code"></block>）。如果使用此變數、則 tridenctl 只會在指定的資料夾中搜尋。</block>
   <block id="deeb141b9b83e90418e171a1871e4c4c" category="summary">您應該使用與安裝 Trident 相同的方法來解除安裝 Trident 。如果您需要修正在升級、相依性問題或升級失敗或不完整之後所觀察到的錯誤、您應該解除安裝 Trident 、並使用該版本的特定指示重新安裝舊版。</block>
   <block id="7fdff6d1496ee07f5530882ace839236" category="paragraph">您應該使用與安裝 Trident 相同的方法來解除安裝 Trident 。</block>
-  <block id="e2f3eebc5fb0722c4ff76f470c4c3644" category="list-text">如果您需要修正在升級、相依性問題或升級失敗或不完整之後所觀察到的錯誤，您應該解除安裝 Trident ，並使用該的特定指示重新安裝舊版<block ref="e168bf6cc8da3b05fae6b22bcd12ba37" category="inline-link-macro-rx"></block>。這是將 _ 降級 _ 降級至較早版本的唯一建議方法。</block>
   <block id="0a5e338ee1a9820e7a4a7d64f09e4a90" category="inline-link-macro">完全移除 Trident 和客戶需求日</block>
   <block id="bfc34bbf9ae6407400b3d77e0e84543b" category="list-text">為了方便升級和重新安裝、解除安裝 Trident 並不會移除 Trident 所建立的 CRD 或相關物件。如果您需要完全移除 Trident 及其所有資料、請參閱<block ref="a2addcf593ef6071e49d2a678662f830" category="inline-link-macro-rx"></block>。</block>
   <block id="39596b8f60148eb1bbb5294ed08b18e3" category="paragraph">如果您要停用 Kubernetes 叢集、則必須先刪除所有使用 Trident 建立之 Volume 的應用程式、然後再解除安裝。如此可確保在刪除之前、不會在 Kubernetes 節點上發佈 PVC 。</block>
@@ -3297,7 +3278,6 @@
   <block id="a958e7fa65b27b4be8589d6d0de8d135" category="list-text">偵測目前安裝的 Trident 版本（版本 _n_ ）。</block>
   <block id="0efdc02c2d9fa1fcf31ff85fec4ed8de" category="summary">您可以使用操作員輕鬆升級現有的 Trident 安裝。</block>
   <block id="9a98985a342ee2d7d213394e90d838a9" category="doc">使用 Trident 營運商或 Helm 升級 Trident 安裝</block>
-  <block id="18466b7fafaca62c9c0d2438889ca0c6" category="admonition">若要從使用命名空間範圍運算子（ 20.07 至 20.10 版）安裝的 Trident 升級、請使用 Trident 的升級指示<block ref="567dd1ff029f25a404a69ff1e3c8d83b" category="inline-link-macro-rx"></block>。</block>
   <block id="76e06d694db0c428e4d51e3354a7a4bd" category="list-text">驗證您的 Trident 版本：</block>
   <block id="1863fa40be678d4efa33c952a5cba52e" category="paragraph">您可以升級 Trident Helm 安裝。</block>
   <block id="b2095ed231848e69cbd92e44defb033b" category="admonition">將已安裝 Trident 的 Kubernetes 叢集從 1.24 升級至 1.25 或更新版本時、您必須<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>先更新 values.yaml 以設定<block ref="94ef2a130a825358ab3002442d6e5145" prefix=" " category="inline-code"></block>或新增<block ref="96d5d0b9a6e3e01b2ae2ed889f75d22e" prefix=" " category="inline-code"></block>至<block ref="cd01e1bae83933b9c59c914bc71332ac" prefix=" " category="inline-code"></block>命令、才能升級叢集。</block>
@@ -3451,7 +3431,6 @@
   <block id="b1ae71d1cd3967fcca9453f4087b19ef" category="list-text">增加了對 Kubernetes 1.25 的支援。升級至 Kubernetes 1.25 之前、您必須將 Trident 升級至 22.10 。</block>
   <block id="95b61962ec35cc252a4791e4101c5aaa" category="list-text">ONTAP-SAN磁碟區現在會使用每節點igroup、只將LUN對應至igroup、同時主動發佈至這些節點、以改善我們的安全狀態。當Trident判斷在不影響作用中工作負載的情況下、現有的磁碟區將會在適當時機切換至新的igroup方案。</block>
   <block id="5e65f8ef909da6c604c403e32b1b48ee" category="paragraph">新增了一個新的<block ref="305368b4f0d008a807e095ab9da58448" category="inline-link-macro-rx"></block>（ PSS ）區段、詳述 Trident 在安裝時啟用的權限。</block>
-  <block id="1709d6f66b1414fcc9f298c36d33f86b" category="paragraph">NetApp持續改善及強化其產品與服務。以下是 Trident 的一些最新功能。如需先前版本的資訊、請參閱<block ref="25da125dffad1d6323c21354bccf0203" category="inline-link-rx"></block>。</block>
   <block id="0e258ce589a7c5edca46e96701e7a846" category="list-text">解決了在 SolidFire 磁碟區上建立超過 32 個快照時、 Trident 效能降低的問題。</block>
   <block id="abf7e791f62ca6d68b31527c63563786" category="list-text">修正 Trident 關機時發生嚴重錯誤的問題（ GitHub 問題 597 ）。</block>
   <block id="20179fee7c8b97f5118f8bb139c3e3ee" category="list-text">解決了所有 Trident 安裝程式都能將純 Kubernetes 識別為 OpenShift 的問題（ GitHub 問題 639 ）。</block>
@@ -4327,8 +4306,6 @@
   <block id="378e6f0ba7080535a4462b5311befb40" category="paragraph">執行此命令會顯示 AppVault 中的可用備份，包括其原始叢集，對應的應用程式名稱，時間戳記和歸檔路徑。</block>
   <block id="053aba80de03f3fdf626d1c858342330" category="list-text">使用 AppVault 名稱和歸檔路徑將應用程式還原至目的地叢集：</block>
   <block id="4ef55c1fec2de9218af40d16cbc021a4" category="list-text">使用下列命令還原應用程式，將方括號中的值取代為您環境中的資訊。命名空間對應引數使用以冒號分隔的命名空間，將來源命名空間對應到正確的目的地命名空間，格式為 source1:dest1 ， source2:dest2 。例如：</block>
-  <block id="41ee1e1e674f49a8e3c78fc5517b1b83" category="inline-link">Trident 24.10</block>
-  <block id="330905133ec61fb32dbdb0593cf466a2" category="list-text"><block ref="330905133ec61fb32dbdb0593cf466a2" category="inline-link-rx"></block></block>
   <block id="14151311f8b442ecc7db1533868dccd9" category="paragraph">雖然不建議使用相同的後端 SVM 來執行兩個 Trident 執行個體。在安裝期間為每個執行個體指定唯一的磁碟區名稱、及 / 或在檔案中指定唯一的<block ref="641b2675465e765661450709e2351a8e" prefix=" " category="inline-code"></block>參數<block ref="57a3822fdb39e72cdc47d89fd04ce467" prefix=" " category="inline-code"></block>。這是為了確保兩個執行個體不使用相同的 FlexVol volume 。</block>
   <block id="c45e7f5f358ba554413458272da37266" category="paragraph"><block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block>驅動程式在同一個 FlexVol volume 中最多建立 200 個 qtree （可設定在 50 到 300 之間），每個叢集節點建立 100,000 個 qtree ，每個叢集建立 2.4M 。當您輸入由經濟駕駛人服務的新<block ref="2b3f8e4d49589c4452db0a07d619d824" prefix=" " category="inline-code"></block>項目時，駕駛會查看是否已有 FlexVol volume 可為新的 Qtree 提供服務。如果 FlexVol volume 不存在，無法為 Qtree 提供服務，則會建立新的 FlexVol volume 。</block>
   <block id="53f6fbaa0c2bc4ebb4fc98f8a0337c54" category="paragraph">這也可在驅動程式上使用，但在 FlexVol volume 層級精細度上使用<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block>，而不是在 qtree 層級精細度上使用。若要啟用由 Trident 提供快照磁碟區的功能、請將後端參數選項設定為 ONTAP 後端<block ref="0a236e7685e50a59df980d0a30929d6c" prefix=" " category="inline-code"></block>上定義的所需快照原則。Trident 不知道儲存控制器所拍攝的任何快照。</block>
@@ -4431,7 +4408,6 @@
   <block id="fcc539559cb740199f02074f11b246c3" category="paragraph">如果使用 IPv6 旗標安裝 Trident 、則可設定為使用 IPv6 位址。IPv6 位址必須以方括弧定義，例如<block ref="33e9328e92e3ef05629093b4693b3925" prefix=" " category="inline-code"></block>。</block>
   <block id="3b4dab2ec7635dde859482b32c23ab9f" category="paragraph">如需無縫 MetroCluster 之間的互通性<block ref="41195e18a4a81a05f5c5a6be365a5602" category="inline-xref-macro-rx"></block>、請參閱。</block>
   <block id="2c8c9fb51502e9a1b2d2539b4d21a27b" category="cell">傳輸協定LIF的IP位址。如果使用 IPv6 旗標安裝 Trident 、則可設定為使用 IPv6 位址。IPv6 位址必須以方括弧定義，例如<block ref="33e9328e92e3ef05629093b4693b3925" prefix=" " category="inline-code"></block>。* 請勿指定 iSCSI 。 *Trident 使用<block ref="2de2f329c45219df280af5a70ed7a17c" category="inline-link-macro-rx"></block>來探索建立多重路徑工作階段所需的 iSCSI 生命。如果明確定義、就會產生警告<block ref="ea76b2438eb5996eb2c347e7341ed59a" prefix=" " category="inline-code"></block>。* MetroCluster 省略。 *請參閱<block ref="41195e18a4a81a05f5c5a6be365a5602" category="inline-xref-macro-rx"></block>。</block>
-  <block id="1f5f7f2866fe3a2c557b2ea38e4c2137" category="cell">用於選擇<block ref="39eea648dab96b0ee6022dabb38bc420" prefix=" " category="inline-code"></block> iSCSI 、<block ref="eac89e2640666fd1076a776e4b748fae" prefix=" " category="inline-code"></block> NVMe / TCP 或<block ref="0f64d0456878c73cbec1ccea842a6f14" prefix=" " category="inline-code"></block> SCSI over Fibre Channel （ FC ）。</block>
   <block id="b1b6ee25d859768bce6271cfb4265c37" category="admonition">如果您在 NetApp ONTAP 上搭配 Trident 使用 Amazon FSX ， NetApp 建議您指定生命體的 DNS 名稱，而非 IP 位址。</block>
   <block id="d5be4c1bab384a780d2912d10b295308" category="paragraph">若要無縫切換和切換，請使用並省略<block ref="924ff83ff1e671bacfb07ff12b845703" prefix=" " category="inline-code"></block>參數來指定 SVM<block ref="a6ea6092cb7b9c5f31909eb4be8fa5ea" prefix=" " category="inline-code"></block> 。例如：</block>
   <block id="c905ec8a79a58aa12ad3c7ae35e3127d" category="example-title">SCSI over FC （ FCP ）範例</block>
@@ -4789,13 +4765,10 @@
   <block id="4d1a32c0e466ff9011c60655b98dbf71" category="inline-link-macro">使用 Amazon EKS 外掛程式自動為 FSx for ONTAP 設定 Trident 後端</block>
   <block id="607ed18429282657fb3f6b377df32f8c" category="inline-link-macro">NetApp Trident 與 Google Cloud NetApp Volumes 的 SMB 協議</block>
   <block id="ee031d295c711ed3119e4ca1bf2829b1" category="inline-link-macro">釋放 NetApp ASA r2 系統對 Kubernetes 區塊儲存的強大功能</block>
-  <block id="a1862e00d8111386cdf238bd23bb97db" category="inline-link">Trident 25.02</block>
-  <block id="25bdd2f6eb0ca7663bf4152396a74a09" category="list-text"><block ref="25bdd2f6eb0ca7663bf4152396a74a09" category="inline-link-rx"></block></block>
   <block id="e26bc895e5bb00237e35bd08e101a228" category="inline-link-macro">25.06</block>
   <block id="e388180fa8946253a28286d92fcbc393" category="cell">2028 年 6 月</block>
   <block id="61a3094d46fa14bffb9067eeb8d3405a" category="paragraph"><block ref="61a3094d46fa14bffb9067eeb8d3405a" category="inline-link-macro-rx"></block></block>
   <block id="843e8c92f2887fa83e4564f86e6a7ca0" category="list-text">您可以直接升級至安裝版本的四個版本範圍內的任何目標版本。例如、您可以直接從 24.06 （或任何 24.06 點版本）升級至 25.06 。</block>
-  <block id="d4ea8129c0158e8c6ac0b3bb00a333e5" category="list-text">如果您要從四個版本的外部版本升級、請執行多步驟升級。使用升級說明從升級至最新版本、以符合四個版本的 <block ref="a799aa6eaf3a5192b34ea19f24bb716f" category="inline-link-macro-rx"></block> 視窗。例如、如果您執行的是 23.07 、而且想要升級至 25.06 ：</block>
   <block id="96643a0b653f3484db440bd905d8e591" category="list-text">第一次從 23.07 升級至 24.06 。</block>
   <block id="0d5f6bd4062e1e564fa83bfc5eb6a64c" category="list-text">然後從 24.06 升級至 25.06 。</block>
   <block id="bc08c4a5eed12311fe8187fb000dd58a" category="paragraph">有關 Amazon S3 策略的更多信息，請參閱<block ref="61017e44ea21b481e69f04f8ac510768" category="inline-link-rx"></block> 。</block>
@@ -5067,8 +5040,6 @@
   <block id="1ad8c45e73d79fb1d5606c962d0f3cda" category="list-text">選擇所需的選項，然後按一下「*安裝*」以開啟操作員配置。</block>
   <block id="3bcd8afe0d2e66ac8ee08b64d8ab5aa9" category="admonition">請確保選擇最新的 Operator 版本。</block>
   <block id="e1834934410991eaa116cd9cffd2e554" category="list-text">保留所有參數，然後按一下“*安裝*”。</block>
-  <block id="8b29df4adf6fbbaec0828beed4564d1b" category="list-text">按一下「查看操作員」以查看操作員的詳細資料。</block>
-  <block id="7b61a3bcc8bbd41470bf0de7fcfd839e" category="list-text">按一下「YAML 檢視」並將以下內容貼上到表單中：</block>
   <block id="5df2f935f2bc3df2c6378f665b3d6659" category="list-text">您可以新增<block ref="e9a7558decb5e432d8b7c4d536cc9876" prefix=" " category="inline-code"></block>在所有 OpenShift 工作節點上配置和啟用 iSCSI 和 Multipath 服務的參數。</block>
   <block id="f61306bfa8c6de676059739358d4479f" category="list-text">按一下「建立」； Trident Orchestrator 將會完全安裝。</block>
   <block id="7f95b6a9d45bd5ee11107a5abb5dd69c" category="section-title">卸載Trident操作員</block>
@@ -5093,12 +5064,10 @@
   <block id="4bdb23ea513714e3ddde2986c05c669f" category="inline-link-macro">增強資料一致性：使用Trident在 OpenShift 虛擬化中使用磁碟區組快照</block>
   <block id="a21cecd213989d401167ec6cfba8d998" category="list-text">2024年11月11日： <block ref="daed3e0cfbeb06368e36167c5fc4f468" category="inline-link-macro-rx"></block></block>
   <block id="dcae39a3bdbd6a2685507ccc14623d62" category="list-text">將 Prometheus ServiceMonitor CRD 應用到叢集：</block>
-  <block id="710d51eba716c95765550f52a1c4fd61" category="cell"><block ref="4aff31f193e6ea4df2a1c4f841bad5d6" prefix="" category="inline-code"></block></block>
   <block id="68087b4c898b9466dc989d8086e173dc" category="cell">覆寫大多數 Kubernetes API 操作的預設 180 秒逾時（如果非零，則以秒為單位）。</block>
   <block id="bd3dd99c8eae44e2ae2bfc8f00dc3db0" category="cell"><block ref="045117b0e0a11a242b9765e79cbf113f" prefix="" category="inline-code"></block></block>
   <block id="44a97f581d6467983edc4e5900722f32" category="list-text">如果您有一個基於手動操作員的部署，並且想要使用基於 Helm 的Trident操作員部署，則應先手動卸載操作員，然後執行 Helm 安裝。這使得 Helm 能夠使用所需的標籤和註解來部署Trident運算子。如果不這樣做，基於 Helm 的Trident操作員部署將因標籤驗證錯誤和註解驗證錯誤而失敗。</block>
   <block id="96fa331785e435bbddfc7f404fa5ce84" category="list-text">如果你有一個<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block>基於部署，無需卸載Trident即可進行基於 Helm 或基於 Operator 的部署。</block>
-  <block id="ebc465247274e830568c785a604321aa" category="paragraph">Kubernetes 操作逾時。</block>
   <block id="487b75b94dd20a59c7005f9de6a6c4a0" category="admonition">這<block ref="d5276bb17ae062102e883a18454c2f1b" prefix=" " category="inline-code"></block>參數僅適用於Trident安裝。</block>
   <block id="0784343c721b59e3c2426a1b76297982" category="admonition">這<block ref="b958a6de9ca123713491252f2ab02f59" prefix=" " category="inline-code"></block>參數僅適用於Trident安裝。</block>
   <block id="1fceae4a3c0d1966481601a7ac4d1f83" category="cell">自動支援代理</block>
@@ -5207,8 +5176,6 @@
   <block id="7cf94358f605f1f7e8dbc9526c3af907" category="cell">trident.netapp.io/skipRecoveryQueue</block>
   <block id="fd94acda3d48b098f39b5364b959552d" category="cell">跳過恢復隊列</block>
   <block id="7ea9fc727097fba59345a8e9de8695fa" category="cell">ontap-nas、ontap-nas-economy、ontap-nas-flexgroup、ontap-san、ontap-san-economy</block>
-  <block id="2f2d18de2d892d2628bd1d6072de9b16" category="inline-link">Trident25.06</block>
-  <block id="9266010dfc4c6c6414f01708ce347cc8" category="list-text"><block ref="9266010dfc4c6c6414f01708ce347cc8" category="inline-link-rx"></block></block>
   <block id="6437a2e69fcb32c6cdefec8d1f3273ba" category="paragraph">截至今日，我們的產品已提供按需快照支援。<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> ，<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> ，<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block> ，<block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> ，<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> ， 和<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block>後端驅動程式。</block>
   <block id="58ae73775a90ed0f630510fb5ac16d15" category="inline-link-macro">25.10</block>
   <block id="9067fce7e82eb78564685065686e7c0a" category="paragraph"><block ref="9067fce7e82eb78564685065686e7c0a" category="inline-link-macro-rx"></block></block>
@@ -5821,8 +5788,6 @@
   <block id="1dba8f0975c45572eb495fa5122b37e8" category="cell">ONTAP （ NFS/SMB 搭配 LDAP ）</block>
   <block id="b7f43df36fb2e13c1c3d456da9ceba9e" category="cell">類似；用於名稱解析 / 驗證；限制為 AD。</block>
   <block id="e447b6c9645ce6cd63337d813a552cd5" category="sidebar">Trident 對 ASA r2 儲存系統的支援</block>
-  <block id="60706cc94c04d32db6c18b4fb8b21f21" category="inline-link">Trident 25.10</block>
-  <block id="69a4986cbe93f4162ce953d8e917b215" category="list-text"><block ref="69a4986cbe93f4162ce953d8e917b215" category="inline-link-rx"></block></block>
   <block id="627219ce2083b03812e10846d1307811" category="list-text">*spec.runImmediately*：（選用）設定為<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>以在建立排程時觸發一次性立即基準執行（根據保留設定進行備份和 / 或快照）。預設為<block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>。這不會修改後續的重複執行。</block>
   <block id="b267d2c4b44dd537f81ddd4d1ca1cdd8" category="paragraph">範例 YAML 文件，用於實現立即運行的排程任務：</block>
   <block id="ea89dfc546da2da95449976a3262efd9" category="list-text">*立即基線保護*：使用 <block ref="40c288e5937b634afc8b0a225fcdb4cf" prefix=" " category="inline-code"></block> 在建立排程時立即建立初始備份或快照，而不是等待首次排程執行時間。預設為 <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>。</block>
@@ -5944,11 +5909,9 @@
   <block id="0963baeb80881f2591bd06d7c9106b2c" category="section-title">檢視原則詳細資料</block>
   <block id="98f5cd9a2cbea70399d87c5824290f9d" category="section-title">更新 Autogrow 策略</block>
   <block id="d73a44f1efd76ad4c6b0a239a95393b5" category="section-title">刪除 Autogrow 策略</block>
-  <block id="a7d2fe608fafbe7aab36a7d35c1c1f76" category="summary">了解控制器的可擴充性、並行行為和功能成熟度。</block>
   <block id="3e763e2b1294995bd50b4c7f4ec3e8b2" category="doc">控制器擴充性</block>
   <block id="e04993fd01b523a76b5b9a538805b2d6" category="section-title">關鍵概念和定義</block>
   <block id="21613907b762f0cc51bc3d23de9acf49" category="section-title">控制器擴充性支援</block>
-  <block id="17f275435be27f21cff221ebd3078f0b" category="section-title">正式發行</block>
   <block id="3d7dbef0187f91e8bfc32cbc02f806d2" category="section-title">啟用控制器擴充性</block>
   <block id="33993cacba834442900d968ea88eeba2" category="section-title">Trident 操作程式部署</block>
   <block id="6df2d6528f4849d5cbf16290f4d980aa" category="section-title">新安裝</block>
@@ -5959,7 +5922,6 @@
   <block id="0b2b95346a7f91dffbae23958f65ce9c" category="paragraph">或者，在自訂的<block ref="ba05023d0f1b5d4b64b6cad4cf9a7ecd" prefix=" " category="inline-code"></block> 檔案中，將<block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 設定為<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>：</block>
   <block id="d7cc744370e9beae47649c3607911efc" category="section-title">Tridentctl 部署</block>
   <block id="a6f89df8745142ea39be8e5c221eaadd" category="paragraph">若要啟用控制器可擴充性與<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block>，請在安裝期間傳遞<block ref="663f61c1cf47f8a531c8d769e8bf59f4" prefix=" " category="inline-code"></block>標誌。</block>
-  <block id="bd2f8366d8a87985dea56cffa8f903f7" category="section-title">技術預覽</block>
   <block id="d37cb90ffa088c33ec5d2fac523c8cf7" category="section-title">並行行為</block>
   <block id="924b1402bc80f16f1f2aee38bf373f90" category="section-title">注意事項和限制</block>
   <block id="5259ae4afb5996ff48788b2fa720114c" category="section-title">建議</block>
@@ -6410,9 +6372,6 @@
   <block id="2c0204a63fd46aab7636df3eb5f83972" category="paragraph">使用 <block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 公用程式、您可以執行 <block ref="b5eda0a74558a342cf659187f06f746f" prefix=" " category="inline-code"></block> 命令來取得從屬磁碟區。如需詳細資訊、請參閱 link:../trident-reference/trident-cl.html<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix="[" category="inline-code"></block> 命令和選項]。</block>
   <block id="69ce754add983294c9646b227af63485" category="list-text">光纖通道協定（FCP）</block>
   <block id="955581130750cc1758fa61171c2e0575" category="paragraph">NetApp Trident 可在公有雲或本地端，跨所有主流 NetApp 儲存平台實現儲存資源的使用與管理，包括本地端 ONTAP 叢集（AFF、FAS 和 ASA）、ONTAP Select、Cloud Volumes ONTAP、Element 軟體（NetApp HCI、SolidFire）、Azure NetApp Files、Amazon FSx for NetApp ONTAP，以及 Google Cloud NetApp Volumes。</block>
-  <block id="1868784d55625cd96ac74dd1393e90f9" category="paragraph">UI 提供預設範例。您可以直接編輯，而無需複製完整組態。</block>
-  <block id="ca375865284ae4e0a7735a38800e6c18" category="paragraph">選用：啟用並行</block>
-  <block id="a7dfe0e5a21691eba1519b710d8d3a75" category="paragraph">若要啟用並行性，請在規格中新增下列欄位：</block>
   <block id="e462982ca8759f37262a2a6a8451e97c" category="paragraph">自動磁碟區擴充功能可讓 Trident 配置的持續磁碟區能夠在已使用容量達到定義的閾值時自動擴展。此功能可降低營運開銷，並有助於防止因容量耗盡而導致的應用程式中斷。自動磁碟區擴充是使用 Autogrow Policies 實作的。Autogrow Policy 定義：</block>
   <block id="be5604670da5d8891500d723278316d1" category="list-text">非揮發性記憶體高速介面 （NVMe）</block>
   <block id="9c0055473b26fecad9098555df70ac26" category="summary">設定 Trident 從 Google Cloud NetApp Volumes 配置儲存設備。</block>
@@ -6872,30 +6831,10 @@
   <block id="dd7353c4d7988d872335950049d0686a" category="paragraph">控制器可擴展性是指 Trident 控制器能夠並行處理多個儲存操作，而不是將它們串行化並置於單一鎖定之後。這些操作包括磁碟區的建立、刪除和調整大小；快照的建立和刪除；磁碟區的發布和取消發布；以及後端管理。</block>
   <block id="b827656f7c03a84a9eec841a3ade5a73" category="paragraph">啟用控制器可擴充性後，對不同磁碟區和後端執行的操作將同時進行。這可以提高吞吐量，並縮短並發 PersistentVolumeClaim 和 VolumeSnapshot 操作數量較多環境下的端對端操作時間。</block>
   <block id="f1a5faafa169183c19702f8a50ad7f4e" category="section-title">預設行為（串列模式）</block>
-  <block id="1f0d67c18fbf2d1bafc6ce9be9111d65" category="paragraph">預設情況下，Trident 控制器一次處理一個作業。每個建立、刪除、調整大小或快照請求完成後，Trident 才會開始處理下一個請求。串行模式是所有安裝的預設支援模式，無需任何組態設定。</block>
-  <block id="171475435f2b9baf282aa0c7e50ff896" category="paragraph">對於大多數工作負載而言，串列模式已足夠。僅當串列處理下的操作量造成積壓時，才啟用控制器可擴展性。</block>
-  <block id="984f6a78be7a7be4718af1d7a71808e6" category="paragraph">Trident 支援不同成熟度等級的控制器可擴充性，以適應不同的儲存驅動程式。</block>
   <block id="e2d6f8e11389cc3db586674fbf6b435b" category="paragraph">The<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>和<block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>驅動程式不同。Trident 僅支援<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>。請勿在後端配置或範例中使用<block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>。</block>
   <block id="f6dd9691ac42776e5f7f6bd2182f9fb4" category="list-text"><block ref="19597d63b6d41cad3fbece8a4b08d9b5" prefix="" category="inline-code"></block>（SAN 和 NVMe）</block>
-  <block id="213d00ebffa67947644df91fc7b89ec8" category="paragraph">該驅動程式存在以下限制：</block>
-  <block id="a8f7aef5eac440389a4ce3e1edb0bec4" category="list-text">控制器並發功能僅用於評估和測試。</block>
-  <block id="d9b978398ead99e55f2c50e5991f5eb2" category="list-text">行為可能會因版本而異。</block>
-  <block id="3e7ac5c341e3bbb8d6dfca1c09dc6599" category="list-text">NetApp 不建議在生產環境中使用。</block>
   <block id="7fa29dd0e21d4182aa81a3766defacd8" category="section-title">enableConcurrency 的運作方式</block>
-  <block id="1b19cdead624e77e8abc05cd66538f45" category="paragraph">當您將<block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>設定為<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>時，Trident 會在控制器管理的所有後端套用並行處理。此設定會同時套用於所有後端。無法針對個別後端或個別驅動程式啟用此功能。</block>
-  <block id="627ef3a1e90588daa1cc0d6b0d22a935" category="paragraph">每個已配置的後端都必須使用正式版或技術預覽版清單中的驅動程式。如果任何後端使用了不支援的驅動程式，Trident 將無法啟動，且 Trident 不會新增使用不支援驅動程式的後端。</block>
-  <block id="fdc6793d9c4d240381dfc489a6f6928f" category="paragraph">若要恢復啟動，請刪除或重新配置任何使用不支援的驅動程式的後端，或停用控制器可擴充性。</block>
   <block id="2646f4a8608cfd55ea63645e7e538bc5" category="section-title">啟用之前</block>
-  <block id="98cbc988108d5b70778972286d6fbae5" category="paragraph">啟用控制器可擴充性之前，請確認所有已設定的後端都使用正式版或技術預覽版清單中的驅動程式。如果任何後端使用了不支援的驅動程式，啟用該功能後 Trident 將無法啟動。</block>
-  <block id="ad372e68120a8061ceb399ebe5658254" category="paragraph">請使用下表決定是否啟用控制器可擴充性。</block>
-  <block id="f67cf47d898e9c3d0e9f1a1e861056bf" category="cell">如果您的環境</block>
-  <block id="d48a5cda4bc91670bf431856c381ab40" category="cell">然後</block>
-  <block id="21f712b06d30f5c37652aecacc1124d1" category="cell">僅使用受支援的驅動程式，且控制器作業存在積壓。</block>
-  <block id="0f232b64f748ecf7e7e1258aa8679a1e" category="cell">啟用控制器可擴充性。</block>
-  <block id="29543f9a0433d487ca9cb5713593b299" category="cell">使用任何不受支援的驅動程式</block>
-  <block id="ddf4119d818a6b4eaa5a2b9bd0335419" category="cell">保持預設串列模式。請勿啟用控制器可擴充性。</block>
-  <block id="6d38c3dbeeddaf1fd12ee33e8beecd1d" category="cell">處理低作業量且無積壓</block>
-  <block id="dc0e242df03d4ed1a6436b81faefe482" category="cell">保持預設序列模式。</block>
   <block id="f97cb7d19b627db6a9727f9de4606a22" category="paragraph">此<block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>組態選項可控制控制器的可擴充性。您必須在 Trident 安裝期間或更新現有部署時明確啟用此選項。</block>
   <block id="62135685adb197869866695df22120f2" category="paragraph">若要使用 Trident operator 啟用控制器擴充性，請在 <block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> 自訂資源（CR）中將 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 設定為 <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>。</block>
   <block id="e23dd382e2bb957c2302b7d7622f9c33" category="paragraph">建立或編輯<block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> CR 並將<block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>設定為<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>：</block>
@@ -6911,20 +6850,12 @@
   <block id="97b4262422499e46aa1f44275ce278f5" category="list-text">僅從資源讀取資料的操作與其他對該資源的讀取操作同時進行。</block>
   <block id="3311a05fd283a483b7c0eb0c9344a053" category="list-text">Trident 將每個管理 LIF 的並行 ONTAP API 請求限制為 20 個，以防止後端儲存系統過載。</block>
   <block id="f0d69cc459b42b6bb6689b3576962349" category="list-text">如果多個後端共用同一個管理 LIF，則它們共用這 20 次請求的限制。</block>
-  <block id="1901101bb6595b77e7053e164fe81447" category="list-text">控制器可擴充性僅支援正式發行清單和技術預覽清單中的驅動程式。如需詳細資訊，請參閱 <block ref="e775c19bcd26c93f19dae525559f0770" category="inline-xref-macro-rx"></block>。</block>
   <block id="7b5ba0ca92b27cfd042734dac9cdb4ac" category="list-text">Trident 控制器在內部管理並行作業。此版本不提供使用者可設定的並行限制。</block>
   <block id="8a0de91527d7ee550fd8aebda3c2cce9" category="list-text">整體吞吐量取決於所使用的儲存驅動程式、後端回應速度和 Kubernetes API 伺服器效能。</block>
   <block id="4284a6a99987baa75dbee580ae6637e5" category="list-text">高並發性會增加後端儲存系統的負載。</block>
   <block id="7897b302164e80cd2b3eb71773b47c90" category="list-text">不同驅動程式的控制器可擴展性行為並不相同。</block>
-  <block id="664cdb68693ede10651b1a577ba48f58" category="list-text">技術預覽版驅動程式在高負載下可能表現不穩定，且不同版本之間的行為可能會有所變化。</block>
   <block id="604ced9bb707fe11f938238e0a01b324" category="list-text">由於並行執行，偵錯並發操作可能更加複雜。指標和日誌可能會顯示交錯的操作輸出。</block>
-  <block id="c666e21de58511a39694b52e03411474" category="paragraph">啟用控制器可擴充性之前，請完成以下步驟：</block>
-  <block id="d564ee65b4e4a38d0f864f8540612c84" category="list-text">確認每個已設定的後端都使用正式版或技術預覽版清單中的驅動程式。</block>
-  <block id="d0099eab7bd6edc06726057b56753e3e" category="list-text">在將變更應用到生產環境之前，先在非生產叢集中進行測試。</block>
-  <block id="0a3ea9e3176262c6dfa4bb14c7563fc6" category="list-text">套用變更後，請確認控制器可擴充性已啟用。</block>
-  <block id="10cc117343ec090091cd5fc7e7c310da" category="paragraph">在使用控制器可擴展性時，請遵循以下一般建議：</block>
   <block id="01bb9c48bb4167ee8d0287db3c03be9c" category="list-text">對於需要高可擴展性的生產環境，請使用通用可用性驅動程式。</block>
-  <block id="05c72ad312294ace14237a9273d7ad6a" category="list-text">僅在非生產環境中評估技術預覽版驅動程式。</block>
   <block id="c4d06709378bbb5b22ac666acafa0e16" category="list-text">大規模運作時，監控後端和控制器的效能。</block>
   <block id="ea23709e9263e62f842d73cafbc348df" category="list-text">不要在自動化腳本中假定操作順序。</block>
   <block id="4e86b8f48a549a425fa2180205394960" category="paragraph">當您使用 GKE 雲端身分安裝 Trident 時，後端會以工作負載身分進行驗證，並省略<block ref="c9ff119073ea2567730fb42e3a4fe805" prefix=" " category="inline-code"></block>區塊。Google Cloud NetApp Volumes 驅動程式的雲端身分配置方式相同。唯一的差異在於<block ref="d45aebe724c55b101f2ae8924ba3d486" prefix=" " category="inline-code"></block>值：NAS（NFS 或 SMB）磁碟區使用<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>，SAN（iSCSI 區塊）磁碟區使用<block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>。</block>
@@ -7067,8 +6998,6 @@
   <block id="0678555704a75d8c6ba937ca89e44347" category="sidebar">移動磁碟區</block>
   <block id="eec73d4903362fb244dc1fa04140d8c8" category="list-text">防止 ONTAP-SAN-ECONOMY 驅動程式在調整大小操作期間 Flexvols 縮小。</block>
   <block id="7a1819119b273216b59fab874ebf86e8" category="list-text">已修正 KubeVirt 虛擬機器應用程式在 AppMirrorRelationship 反向、反向重新同步和重新同步作業期間，錯誤地重新建立 PersistentVolumeClaims 的問題。</block>
-  <block id="f4dfb48579d3f90a417158e53e75204a" category="inline-link">Trident 26.02</block>
-  <block id="20c6994509b12de80a77f23b290b8bcd" category="list-text"><block ref="20c6994509b12de80a77f23b290b8bcd" category="inline-link-rx"></block></block>
   <block id="648540f1a67ebba0071e70944d7527c2" category="paragraph"><block ref="648540f1a67ebba0071e70944d7527c2" category="inline-link-macro-rx"></block></block>
   <block id="172ebadfc5f13c0aff9b7f172bc4fed4" category="cell">2027 年 7 月</block>
   <block id="4aab0cfeaa9a8262994350900bdd20f2" category="cell">2028 年 7 月</block>
@@ -7175,7 +7104,6 @@
   <block id="791aed607ce65a32c8115590f604749d" category="list-text">在主要 Kubernetes 叢集上，建立 TridentTridentSnapshotInfoCR 以取得內部詳細資訊。</block>
   <block id="e239ae5dff4b309ee9e4b5a6800472ca" category="list-text">在輔助 Kubernetes 叢集上，將 _TridentMirrorRelationship_ CR 的 _spec.state_ 欄位更新為 _promoted_，並將 _spec.volumeMappings[].promotedSnapshotHandle_ 更新為快照的 internalName。</block>
   <block id="053cd9e68cf6c155e5b93616bc7e3e32" category="summary">了解如何在 Trident 安裝中建立和使用 ONTAP NAS 驅動程式。本節提供後端組態範例以及如何將後端對應到 StorageClasses 的詳細資訊。</block>
-  <block id="6385f58528c659bddf97b765fc51aebb" category="paragraph">啟用並行 Trident 控制器作業，以提高處理量。如需支援驅動程式的詳細資訊，請參閱連結：https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。</block>
   <block id="fa2a90c552980287d1861c7eac323e01" category="paragraph">若要啟用並行 Trident 控制器作業以提高處理量，請在安裝期間新增 <block ref="663f61c1cf47f8a531c8d769e8bf59f4" prefix=" " category="inline-code"></block> 選項，如本範例所示。如需支援驅動程式的詳細資訊，請參閱連結： https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。</block>
   <block id="47c02bc65a2a3f5c0f90a1cf7ed0ea36" category="cell">全面支援結束</block>
   <block id="7f96dba5716924fd66233cd2846ba50c" category="cell">有限支援結束</block>
@@ -7236,9 +7164,6 @@
   <block id="2e521bb61d9127d4460f3262267cd834" category="doc">跨命名空間共享 Trident NFS Volume</block>
   <block id="64fc6c7cb21b21d1926676a7cc84c9cf" category="doc">準備 Trident 工作節點</block>
   <block id="0406d6d74f60ba2c6f159acd8ec39fe3" category="paragraph">您可以設定 Trident Protect 24.10 來管理資料保護作業期間 VM 檔案系統的凍結和解凍，方法是<block ref="f05311f373ee14a3af3c60c2790709f1" category="inline-link-macro-rx"></block>然後使用下列指令：</block>
-  <block id="b946bbde5980c7b2e883cae71054f8ee" category="paragraph">如果您使用的不是 Trident 26.10 版本，則可以根據 <block ref="6d47e9235a19453f00cf246917b9e162" category="inline-link-macro-rx"></block> 取得先前版本的文件。</block>
-  <block id="334a133ff08c4dadb2af36f2b1c9f1c6" category="inline-link">Trident 26.06</block>
-  <block id="2f5154285bcc098076baef3c0246fa8c" category="list-text"><block ref="2f5154285bcc098076baef3c0246fa8c" category="inline-link-rx"></block></block>
   <block id="94d852be64579a03785f8126dce23194" category="inline-link-macro">ONTAP Volume 自動調整規模</block>
   <block id="85f97c151cfe4a92c49f46664053600c" category="paragraph">是的。您可以擴充由 Trident 建立的 NFS PVC。Trident Autogrow 原則可以根據容量臨界值自動擴充 PVC。ONTAP Volume 自動調整規模是分隔的，並適用於支援的 ONTAP SAN 驅動程式：它會擴充後端 FlexVol 而不變更 PVC 大小。如需詳細資訊，請參閱 <block ref="756d4a0516957f8f26c64062743e5ac9" category="inline-link-macro-rx"></block>。</block>
   <block id="ae0ed8d0e910769af348e3a943a88167" category="inline-link-macro">26.10</block>
@@ -7427,7 +7352,6 @@
   <block id="88971c6dff50cd592e033fa37bc2f0b8" category="cell">protect.trident.netapp.io/retain-mac-address</block>
   <block id="53f2577ac72526c643a0b7b560851162" category="cell">對於 KubeVirt 虛擬機器，請設定為<block ref="ebc576222020c2a2ae2fc769169f1d2a" prefix=" " category="inline-code"></block>以在還原時保留第一個網路介面的 MAC 位址，例如當應用程式授權綁定到該介面時。適用於所有還原 CR 類型以及 AppMirrorRelationship （請在提升關係之前設定）。預設情況下， Trident Protect 會移除此 MAC 位址以防止衝突。如果來源虛擬機器仍在同一網路上運行，請先將其關閉或還原到隔離的網路，以避免複製的 MAC 位址。</block>
   <block id="96c3286001ac8ebf6e5f4df084f5a024" category="cell">未設定（MAC 位址已移除）</block>
-  <block id="a5589969ae7091f15ee7a2509bb8dfc8" category="list-text">如果您要從超出四版本週期範圍的版本升級，請執行多步驟升級。使用您要升級的 <block ref="a799aa6eaf3a5192b34ea19f24bb716f" category="inline-link-macro-rx"></block> 版本對應的升級說明，升級到符合四版本視窗期的最新版本。例如，如果您目前執行的是 24.10 版本，並且想要升級至 26.10 版本：</block>
   <block id="cc1551a37cd52895c341fc978ff07c1a" category="list-text">首次從 24.10 升級到 25.06。</block>
   <block id="8dd275d4684bcd23d89c5292a7b8fc51" category="list-text">然後從 25.06 升級到 26.10 。</block>
   <block id="79b6880507055afcab793d03f1289e27" category="list-text">*metadata.annotations.protect.trident.netapp.io/retain-mac-address*：（選用）設定為<block ref="ebc576222020c2a2ae2fc769169f1d2a" prefix=" " category="inline-code"></block> 以保留目的地叢集上 KubeVirt 虛擬機器的 MAC 位址。請參閱 <block ref="cf85d34a2501a03e04af1a5a753874b6" category="inline-link-macro-rx"></block>。</block>
@@ -7497,7 +7421,6 @@
   <block id="425083a077f0deb3d30d2182b7a5d1b7" category="list-text"><block ref="425083a077f0deb3d30d2182b7a5d1b7" category="inline-link-macro-rx"></block></block>
   <block id="e83c981c2d710d71374eb3187e8da70c" category="list-text"><block ref="e83c981c2d710d71374eb3187e8da70c" category="inline-link-macro-rx"></block></block>
   <block id="e34c721c18bcb361ffdfde7c7e05dcc7" category="list-text"><block ref="e34c721c18bcb361ffdfde7c7e05dcc7" category="inline-link-macro-rx"></block></block>
-  <block id="7025f9b1df4a60725a7af1d637587d57" category="admonition">此 <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 驅動程式支援磁碟區匯入。使用此 <block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 驅動程式匯入 Qtree 是一項技術預覽功能，不支援在生產環境中使用。此 <block ref="70d5dbddc55e3700ddbc8d21f0de22a3" prefix=" " category="inline-code"></block> 驅動程式不支援匯入。如需詳細資訊，請參閱 <block ref="789b6758f1cde553cc7d543061e548ae" category="inline-link-macro-rx"></block>。</block>
   <block id="be7cddf54a6a1bcd6f43d9a6ec2745a0" category="section-title">Google Cloud NetApp Volumes 後端驅動程式</block>
   <block id="c9bd6f2053e8908445d59d9fbdec941d" category="paragraph">Trident 支援適用於 NAS 工作負載的 <block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block> 驅動程式，以及適用於 SAN（iSCSI）工作負載的 <block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>。在 GCP 上執行的 OpenShift 叢集上，從 Trident 26.10 開始，這兩個驅動程式都支援 Google Cloud Workload Identity Federation。這包括自行管理的 OpenShift Container Platform（OCP，包括 IPI 部署）和 OpenShift Dedicated（OSD）。</block>
   <block id="904f1ce016e124cf5ffabc6aae5a329a" category="paragraph">有關後端組態和 WIF 先決條件，請參閱<block ref="1ccc8fd040a5f33ce0b00e8b14974395" category="inline-link-macro-rx"></block>和<block ref="9dbc2d7919ac1a49bc79bcf3456caa07" category="inline-link-macro-rx"></block>。</block>
@@ -7623,9 +7546,7 @@
   <block id="2407236f70cfb3e6a9089a8ae4f42493" category="list-text">Azure 中國</block>
   <block id="9b344e55b72fd40d7385656b99fa94a9" category="paragraph">對於 Azure Government 後端，請在後端組態中設定<block ref="2c2dd2a1737a7ba68195b912fe21b1cf" prefix=" " category="inline-code"></block>：</block>
   <block id="f54e46319b5367958a900a17d8fc5334" category="paragraph">Trident Autogrow 原則會擴充 PVC。這與 <block ref="393332c3692707127ed7f23d7a353cb6" category="inline-link-macro-rx"></block> 不同，後者會擴充基礎 FlexVol 而不改變 PVC 大小。</block>
-  <block id="79f7db0b70b4d627e100e006130746b7" category="paragraph">部署前，請確定哪些 Trident 驅動程式在正式發佈時支援控制器可擴充性，哪些驅動程式在 Trident 26.10 中以技術預覽版的形式提供。這有助於您做出明智的部署決策並管理風險。控制器可擴充性預設為停用狀態。</block>
   <block id="584baab85e866d19c2c1351d688b6261" category="paragraph">以下驅動程式在 Trident 26.10 正式版中支援控制器擴充性：</block>
-  <block id="9e575baf73cf9245c857a33cf1348966" category="paragraph">以下驅動程式在 Trident 26.10 中以技術預覽功能的形式支援控制器可擴充性：</block>
   <block id="854e430c0b20ace7e7e3c440c07ee4d2" category="paragraph">以下幾點適用於 Trident 26.10 中的控制器可擴充性：</block>
   <block id="f2a79e9611d56c5600b31eeef854b379" category="summary">使用 Trident 和容器物件儲存介面來資源配置與存取 S3 儲存桶。</block>
   <block id="8b45856ffafaa264e7a189c1c4efc020" category="paragraph">使用容器物件儲存介面（COSI）透過 Trident 代管的 Kubernetes 資源為 Kubernetes 工作負載資源配置 S3 儲存桶。</block>
@@ -7982,4 +7903,46 @@
   <block id="ed512e1d39482533d83a0a5c9f3f7491" category="list-text">當使用執行 RHEL/Red Hat Enterprise Linux CoreOS（RHCOS）的工作節點並搭配 FC PVs 時，請在 <block ref="70f68bb2f748b85de6526bfe236ea1e9" prefix=" " category="inline-code"></block> StorageClass 中指定 mountOption 以執行即時空間回收。請參閱<block ref="39abe31e08fa522dc5c9e44f023189e0" category="inline-link-rx"></block>。</block>
   <block id="97153228c65de8ff5f41d3c9002c2323" category="list-text">要對 iSCSI PV 執行線上空間回收，工作節點上的底層作業系統可能需要將掛載選項傳遞給磁碟區。對於 RHEL/Red Hat Enterprise Linux CoreOS (RHCOS) 實例來說尤其如此，它們需要<block ref="70f68bb2f748b85de6526bfe236ea1e9" prefix=" " category="inline-code"></block><block ref="dcb791b017dc01f9bdeee0969588a09a" category="inline-link-rx"></block>；確保 discard mountOption 包含在您的<block ref="15699dd651c6fec3ed329f2bf55d54b4" category="inline-link-rx"></block><block ref="e1e2a331ab1d8dccfea06fc8e04e2f5d" prefix="[" category="inline-code"></block>中，以支援線上區塊丟棄。</block>
   <block id="9c2830886715ed70283933187320a758" category="list-text">當使用執行 RHEL/Red Hat Enterprise Linux CoreOS（RHCOS）的工作節點並搭配 iSCSI PV 時，請在StorageClass 中指定<block ref="70f68bb2f748b85de6526bfe236ea1e9" prefix=" " category="inline-code"></block> mountOption 以執行即時空間回收。請參閱<block ref="39abe31e08fa522dc5c9e44f023189e0" category="inline-link-rx"></block>。</block>
+  <block id="2eddef7fd1a1cf579f2ec533a848aba2" category="cell"><block ref="461bb9ff58156120103535333e397d4d" prefix="" category="inline-code"></block></block>
+  <block id="cbddac19987b107acefb48e2ce2db278" category="paragraph">在快照刪除期間，Trident 開始拆分保持快照繁忙狀態的 Clone 之前等待的秒數。預設值為 <block ref="641bed6f12f5f0033edd3827deec6759" prefix=" " category="inline-code"></block> 秒（24 小時）。如果設定為預設值或更高，當 ONTAP 傳回「快照繁忙」錯誤時，Trident 將套用指數退避，初始時間為 5 分鐘，上限為 1 小時；在指定時間間隔內重試不會呼叫 ONTAP。低於 <block ref="641bed6f12f5f0033edd3827deec6759" prefix=" " category="inline-code"></block> 時，Trident 會在每次 CSI 重試時呼叫 ONTAP，且不使用退避機制。</block>
+  <block id="29e633dce834853b95ae280907bbed41" category="paragraph"><block ref="641bed6f12f5f0033edd3827deec6759" prefix="" category="inline-code"></block></block>
+  <block id="d54bd90dec2c3c82867734c8844b5d6d" category="paragraph">Kubernetes 操作逾時時間，以秒為單位的整數表示。</block>
+  <block id="8f6c08227a11c89c47d71368ee8be24b" category="paragraph">啟用並行 Trident 控制器作業，以提高處理量。</block>
+  <block id="aed942e952c7872e31878ac732d5dbef" category="admonition">您必須在 Trident 安裝期間或更新現有部署時明確啟用此選項。</block>
+  <block id="24de1f904ec330ef9230dc8e03d30dca" category="paragraph">如需支援驅動程式的詳細資訊，請參閱連結： https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。</block>
+  <block id="6a02436061265ceeba64876e93f7a4f9" category="list-text">點擊 *View Operator* 以檢視 Operator 詳細資料。選擇 *Trident Orchestrator* 索引標籤，然後點擊 *建立執行個體*。</block>
+  <block id="14be32f7ba8f84704f4c312900ff7857" category="list-text">在建立表單中，選擇 *YAML 檢視* 並編輯 UI 提供的<block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block>範例。請勿將其替換為分隔的完整組態。</block>
+  <block id="48dacced6ec94c5cb4d6937f05d93ba8" category="paragraph">若要啟用並行，請新增<block ref="a4e7c85b25780d3405c35482fbcee8c3" prefix=" " category="inline-code"></block>於現有的<block ref="084d5d41838f6b2d8b0c1f1176d66d01" prefix=" " category="inline-code"></block>區段下方：</block>
+  <block id="0919404c158a119162b6d17412099e85" category="list-text">如果升級後出現錯誤、相依性問題或升級失敗／不完整，需要修復，則應解除安裝 Trident，然後依照對應版本的說明重新安裝早期版本。這是_降級_到早期版本的唯一推薦方法。</block>
+  <block id="6cb6457c77d43e645e6ad531fd87c3e7" category="admonition">若要從使用命名空間範圍運算子安裝的 Trident（版本 20.07 至 20.10）進行升級，請使用適用於您已安裝的 Trident 版本的升級說明。</block>
+  <block id="c6e5aff4c5e70680da18857e52172127" category="list-text">如果您要從超出四版本週期範圍的版本升級，請執行多步驟升級。使用您要升級的早期版本的升級說明，升級到符合四版本視窗期的最新版本。例如，如果您目前執行的是 23.07 版本，並且想要升級至 25.06 版本：</block>
+  <block id="2e70b47949012cf02943c8e4a0aee0bf" category="list-text">如果您要從超出四版本週期範圍的版本升級，請執行多步驟升級。使用您要升級的早期版本的升級說明，升級到符合四版本視窗期的最新版本。例如，如果您目前執行的是 24.10 版本，並且想要升級至 26.10 版本：</block>
+  <block id="dbd99c5a621a4214b07e05028525602a" category="admonition">此 <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 驅動程式支援磁碟區匯入。使用此 <block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 驅動程式匯入 Qtree 是一項技術預覽功能，不支援在生產環境中使用。此 <block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> 驅動程式不支援匯入。如需詳細資訊，請參閱 <block ref="789b6758f1cde553cc7d543061e548ae" category="inline-link-macro-rx"></block>。</block>
+  <block id="a5f3bd6ab015dbbb8b7d917312c67e5d" category="paragraph">NetApp 不斷改進和增強其產品和服務。以下是 Trident 的一些最新功能。</block>
+  <block id="7866a1b570218718d3d6e2c2edf7aa5e" category="paragraph">用戶端私密金鑰的 Base64 編碼值。用於憑證型驗證。</block>
+  <block id="fbdb5122847464abafb6b8fbf22ce698" category="paragraph">使用憑證型驗證時，除了透過<block ref="52c7b8f36716d3230d8fac3536f346c7" prefix=" " category="inline-code"></block>參照此 Secret 之外，還請在<block ref="913a4b06671d1e04e6582a85afe3abbe" prefix=" " category="inline-code"></block> 規格中加入<block ref="79fffaff4013c1e8c508e76646eca77b" prefix=" " category="inline-code"></block>參數。若使用受信任的 CA，也請在後端規格中加入<block ref="8468461bca00a47ab5ddba2afc45f52c" prefix=" " category="inline-code"></block>。如需詳細資訊，請參閱<block ref="3f6dcd924a8de49d7dd2ce73ebeff2c3" category="inline-link-macro-rx"></block>。</block>
+  <block id="6a6de0ba319e24e0d4b8c88f30d37ffd" category="summary">了解控制器的擴充性、並行行為與支援的驅動程式。</block>
+  <block id="232abcc66c62ecea4d83b09a47f7d830" category="paragraph">預設情況下，<block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 設為 <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>，且 Trident 以序列模式運作。</block>
+  <block id="16c8dc3326a9086ad075f5b20d9bd835" category="paragraph">預設情況下，<block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 會設定為 <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>，且對於所有新安裝與從早期 Trident 版本升級的環境，Trident 會以串列模式運作。串列模式不需要任何組態，且所有後端和驅動程式無需額外組態即可正常運作。除非您明確將 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 設定為 <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>，否則執行階段行為不會改變。</block>
+  <block id="e287ed68766445199e03b92b9c2deca4" category="paragraph">此 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 選項是全域的、全有或全無的設定。它無法限定於個別驅動程式或後端。當您將其設定為 <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block> 時，所有後端會同時切換至並行模式。</block>
+  <block id="cac6e07598ded0310d149b680bf30e41" category="paragraph">啟用控制器擴充性之前，請先驗證每個後端是否都使用支援的驅動程式。如果任何後端使用不支援的驅動程式， Trident 將拒絕啟動，而且所有後端上的所有儲存設備作業都將失敗。在啟用並行的情況下， Trident 也將拒絕新增使用不支援驅動程式的新後端。</block>
+  <block id="1fb8b4cf2eb662a53a31d55f96367038" category="paragraph">若要識別後端使用的驅動程式，請執行：</block>
+  <block id="59afb7c545fbf908f85da358b8b5c1a7" category="paragraph">如果 Trident 因為後端使用了不支援的驅動程式而拒絕啟動，移除或重新組態該後端，或停用控制器擴充性。</block>
+  <block id="b0e25bd1cf79f84511d98b045a2457a3" category="paragraph">在啟用控制器擴充性之前，請先識別 Trident 安裝中每個後端的驅動程式類型。執行<block ref="c3faf5c8de9f21f7eddb5f1c840000c0" prefix=" " category="inline-code"></block>，然後使用下表判斷您的環境是否已準備就緒。</block>
+  <block id="4bc98c974aa2bf22885b446cf0cd1187" category="cell">您的後端環境</block>
+  <block id="d783da95dc35f014ecd1112ff6616cc3" category="cell">可以啟用並行嗎？</block>
+  <block id="ae651cf36408bd2f7e664d908b21b5d8" category="cell">已準備好投入生產？</block>
+  <block id="746b231b966af15f3cff713ca45075eb" category="cell">指導</block>
+  <block id="bc37bb82b38f09d1482ed32e07033cbe" category="cell">所有後端均使用支援的驅動程式 <block ref="19597d63b6d41cad3fbece8a4b08d9b5" prefix="(" category="inline-code"></block> SAN 和 NVMe，<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block>，<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block>，<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block>，<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block>，<block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block>，<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>，<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block>，<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>）</block>
+  <block id="78a9f0798250b9d130c9b5a796c78249" category="cell">可在生產環境中安全啟用。所有受支援的驅動程式都將以並行模式運作。</block>
+  <block id="c98768a9aa83e1785730528af8f21a32" category="cell">任何後端都使用了不支援的驅動程式</block>
+  <block id="d583affab7577ab88eacfd34fd3030a0" category="cell">Trident 將拒絕啟動，所有後端的所有儲存設備作業都將失敗。請在啟用前移除或移轉不支援的後端。</block>
+  <block id="fe3945abeda43e6cc5b43ef6d8c0c3a4" category="list-text">控制器擴充性僅支援 <block ref="e775c19bcd26c93f19dae525559f0770" category="inline-xref-macro-rx"></block> 中列出的驅動程式。</block>
+  <block id="ef256d87faf95f110f29ea5864731778" category="paragraph">啟用控制器擴充性之前：</block>
+  <block id="567ba9ec095da2b004f688e222879a5c" category="list-text">執行<block ref="c3faf5c8de9f21f7eddb5f1c840000c0" prefix=" " category="inline-code"></block> 並附註每個後端的驅動程式類型。</block>
+  <block id="27ad6aa45078cc7ae77bddfe13abd2a7" category="list-text">確認所有驅動程式都會出現在您的 Trident 版本支援的驅動程式清單中。</block>
+  <block id="0c34dbbf81eef6e49ac262dfca0a301e" category="list-text">如果任何驅動程式不在支援清單中，請停止。在移除這些後端或將其移轉至支援的驅動程式之前，請勿啟用並行。</block>
+  <block id="d0ac9b93d6abf70c9d08992a81176f8a" category="list-text">啟用後，使用 <block ref="8e2b0b24a8b447cbe2bd763f0c39872b" prefix=" " category="inline-code"></block> 檢查控制器記錄。</block>
+  <block id="2dc11fec2fedacf3c4fc55861afb6a28" category="list-text">啟用後，監控後端和 Kubernetes API 伺服器效能。</block>
+  <block id="52a1e17b2cf234e9d16ad9ae6b10c8ee" category="cell">用於選擇 <block ref="39eea648dab96b0ee6022dabb38bc420" prefix=" " category="inline-code"></block> 用於 iSCSI 、 <block ref="eac89e2640666fd1076a776e4b748fae" prefix=" " category="inline-code"></block> 用於 NVMe/TCP ，或 <block ref="0f64d0456878c73cbec1ccea842a6f14" prefix=" " category="inline-code"></block> 用於透過 Fibre Channel （FC）的 SCSI 。附註：此 <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 驅動程式僅支援 iSCSI <block ref="39eea648dab96b0ee6022dabb38bc420" prefix="(" category="inline-code"></block> ）。</block>
 </blocks>

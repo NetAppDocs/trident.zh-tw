@@ -152,7 +152,7 @@ NOTE: NVMe 僅支援ONTAP REST API，不支援 ONTAPI (ZAPI)。
 
  a| 
 `sanType`
-| 用於選擇 `iscsi` iSCSI 、 `nvme` NVMe / TCP 或 `fcp` SCSI over Fibre Channel （ FC ）。 | `iscsi` 如果空白 
+| 用於選擇 (`iscsi` 用於 iSCSI 、  `nvme` 用於 NVMe/TCP ，或  `fcp` 用於透過 Fibre Channel （FC）的 SCSI 。附註：此  `ontap-san-economy` 驅動程式僅支援 iSCSI (`iscsi` ）。 | `iscsi` 如果空白 
 
 
 | `formatOptions`  a| 
@@ -235,6 +235,9 @@ Trident建議採用以下選項來加速格式化流程：
 | 「PlitOnClone」 | 建立複本時、從其父複本分割複本 | "假" 
 
 
+| `cloneSplitDelay` | 在快照刪除期間，Trident 開始拆分保持快照繁忙狀態的 Clone 之前等待的秒數。預設值為  `86400` 秒（24 小時）。如果設定為預設值或更高，當 ONTAP 傳回「快照繁忙」錯誤時，Trident 將套用指數退避，初始時間為 5 分鐘，上限為 1 小時；在指定時間間隔內重試不會呼叫 ONTAP。低於  `86400` 時，Trident 會在每次 CSI 重試時呼叫 ONTAP，且不使用退避機制。 | `86400` 
+
+
 | 加密 | 在新 Volume 上啟用 NetApp Volume Encryption (NVE)；預設為 `false`。必須在叢集上取得 NVE 授權並啟用，才能使用此選項。如果後端已啟用 NAE，則在 Trident 中資源配置的任何 Volume 都會啟用 NAE。如需詳細資訊，請參閱：link:../trident-reco/security-reco.html["Trident 如何與 NVE 和 NAE 搭配運作"]。 | “false” *如果指定，則設定為 `true`適用於 ASA r2 系統*。 
 
 
@@ -242,6 +245,9 @@ Trident建議採用以下選項來加速格式化流程：
 
 
 | 「分層政策」 | 分層策略使用「無」 *不要為 ASA r2 系統指定*。 |  
+
+
+| `skipRecoveryQueue` | 刪除磁碟區時，繞過儲存中的復原佇列，立即刪除磁碟區。 | `""` 
 
 
 | `nameTemplate` | 建立自訂磁碟區名稱的範本。 | " 

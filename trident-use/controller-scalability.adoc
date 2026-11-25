@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: trident-use/controller-scalability.html 
 keywords: trident, controller scalability, concurrency, san, nas, san-nvme, gcnv, ontap-nas-economy, ontap-san-economy, ontap-nas-flexgroup, asa-r2 
-summary: 了解控制器的可擴充性、並行行為和功能成熟度。 
+summary: 了解控制器的擴充性、並行行為與支援的驅動程式。 
 ---
 = 控制器擴充性
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: 了解控制器的可擴充性、並行行為和功能成熟度。
 [role="lead"]
 Trident 透過提高多個儲存驅動程式之間的並行性來增強控制器的可擴充性。啟用控制器可擴充性後，Trident 控制器會並行處理儲存作業，而非序列化處理，從而提高具有大量並行作業的 Kubernetes 環境中的處理量。
 
-部署前，請確定哪些 Trident 驅動程式在正式發佈時支援控制器可擴充性，哪些驅動程式在 Trident 26.10 中以技術預覽版的形式提供。這有助於您做出明智的部署決策並管理風險。控制器可擴充性預設為停用狀態。
+預設情況下， `enableConcurrency` 設為  `false`，且 Trident 以序列模式運作。
 
 
 
@@ -35,24 +35,16 @@ Trident 透過提高多個儲存驅動程式之間的並行性來增強控制器
 [[default-behavior-serial-mode]]
 == 預設行為（串列模式）
 
-預設情況下，Trident 控制器一次處理一個作業。每個建立、刪除、調整大小或快照請求完成後，Trident 才會開始處理下一個請求。串行模式是所有安裝的預設支援模式，無需任何組態設定。
-
-對於大多數工作負載而言，串列模式已足夠。僅當串列處理下的操作量造成積壓時，才啟用控制器可擴展性。
+預設情況下， `enableConcurrency` 會設定為  `false`，且對於所有新安裝與從早期 Trident 版本升級的環境，Trident 會以串列模式運作。串列模式不需要任何組態，且所有後端和驅動程式無需額外組態即可正常運作。除非您明確將  `enableConcurrency` 設定為  `true`，否則執行階段行為不會改變。
 
 
 
 [[controller-scalability-support]]
 == 控制器擴充性支援
 
-Trident 支援不同成熟度等級的控制器可擴充性，以適應不同的儲存驅動程式。
-
-
-
-[[general-availability]]
-=== 正式發行
-
 以下驅動程式在 Trident 26.10 正式版中支援控制器擴充性：
 
+* `asa-r2`（SAN 和 NVMe）
 * 「ONTAP-SAN」
 * 「ONTAP-NAS」
 * 《ONTAP-NANAS經濟》
@@ -70,56 +62,40 @@ The `google-cloud-netapp-volumes`和 `google-cloud-netapp-volumes-san`驅動程�
 ====
 
 
-[[technical-preview]]
-=== 技術預覽
-
-以下驅動程式在 Trident 26.10 中以技術預覽功能的形式支援控制器可擴充性：
-
-* `asa-r2`（SAN 和 NVMe）
-
-
-該驅動程式存在以下限制：
-
-* 控制器並發功能僅用於評估和測試。
-* 行為可能會因版本而異。
-* NetApp 不建議在生產環境中使用。
-
-
-
-
 [[how-enableconcurrency-works]]
 == enableConcurrency 的運作方式
 
-當您將 `enableConcurrency`設定為 `true`時，Trident 會在控制器管理的所有後端套用並行處理。此設定會同時套用於所有後端。無法針對個別後端或個別驅動程式啟用此功能。
+此  `enableConcurrency` 選項是全域的、全有或全無的設定。它無法限定於個別驅動程式或後端。當您將其設定為  `true` 時，所有後端會同時切換至並行模式。
 
-每個已配置的後端都必須使用正式版或技術預覽版清單中的驅動程式。如果任何後端使用了不支援的驅動程式，Trident 將無法啟動，且 Trident 不會新增使用不支援驅動程式的後端。
+[IMPORTANT]
+====
+啟用控制器擴充性之前，請先驗證每個後端是否都使用支援的驅動程式。如果任何後端使用不支援的驅動程式， Trident 將拒絕啟動，而且所有後端上的所有儲存設備作業都將失敗。在啟用並行的情況下， Trident 也將拒絕新增使用不支援驅動程式的新後端。
 
-若要恢復啟動，請刪除或重新配置任何使用不支援的驅動程式的後端，或停用控制器可擴充性。
+====
+若要識別後端使用的驅動程式，請執行：
+
+[source, console]
+----
+tridentctl get backends -n trident
+----
+如果 Trident 因為後端使用了不支援的驅動程式而拒絕啟動，移除或重新組態該後端，或停用控制器擴充性。
 
 
 
 [[before-you-enable]]
 == 啟用之前
 
-[IMPORTANT]
-====
-啟用控制器可擴充性之前，請確認所有已設定的後端都使用正式版或技術預覽版清單中的驅動程式。如果任何後端使用了不支援的驅動程式，啟用該功能後 Trident 將無法啟動。
+在啟用控制器擴充性之前，請先識別 Trident 安裝中每個後端的驅動程式類型。執行 `tridentctl get backends -n trident`，然後使用下表判斷您的環境是否已準備就緒。
 
-====
-請使用下表決定是否啟用控制器可擴充性。
-
-[cols="1,1"]
+[cols="2,1,1,3"]
 |===
-| 如果您的環境 | 然後 
+| 您的後端環境 | 可以啟用並行嗎？ | 已準備好投入生產？ | 指導 
 
 
-| 僅使用受支援的驅動程式，且控制器作業存在積壓。 | 啟用控制器可擴充性。 
+| 所有後端均使用支援的驅動程式 (`asa-r2` SAN 和 NVMe， `ontap-san`， `ontap-nas`， `ontap-nas-economy`， `ontap-nas-flexgroup`， `ontap-san-economy`， `google-cloud-netapp-volumes`， `azure-netapp-files`， `solidfire-san`） | 是的 | 是的 | 可在生產環境中安全啟用。所有受支援的驅動程式都將以並行模式運作。 
 
 
-| 使用任何不受支援的驅動程式 | 保持預設串列模式。請勿啟用控制器可擴充性。 
-
-
-| 處理低作業量且無積壓 | 保持預設序列模式。 
+| 任何後端都使用了不支援的驅動程式 | 否 | 否 | Trident 將拒絕啟動，所有後端的所有儲存設備作業都將失敗。請在啟用前移除或移轉不支援的後端。 
 |===
 
 
@@ -269,12 +245,11 @@ kubectl logs -n trident deploy/trident-controller | grep -i concurrency
 
 以下幾點適用於 Trident 26.10 中的控制器可擴充性：
 
-* 控制器可擴充性僅支援正式發行清單和技術預覽清單中的驅動程式。如需詳細資訊，請參閱 <<before-you-enable,啟用之前>>。
+* 控制器擴充性僅支援 <<before-you-enable,啟用之前>> 中列出的驅動程式。
 * Trident 控制器在內部管理並行作業。此版本不提供使用者可設定的並行限制。
 * 整體吞吐量取決於所使用的儲存驅動程式、後端回應速度和 Kubernetes API 伺服器效能。
 * 高並發性會增加後端儲存系統的負載。
 * 不同驅動程式的控制器可擴展性行為並不相同。
-* 技術預覽版驅動程式在高負載下可能表現不穩定，且不同版本之間的行為可能會有所變化。
 * 由於並行執行，偵錯並發操作可能更加複雜。指標和日誌可能會顯示交錯的操作輸出。
 
 
@@ -283,17 +258,17 @@ kubectl logs -n trident deploy/trident-controller | grep -i concurrency
 [[recommendations]]
 == 建議
 
-啟用控制器可擴充性之前，請完成以下步驟：
+啟用控制器擴充性之前：
 
-. 確認每個已設定的後端都使用正式版或技術預覽版清單中的驅動程式。
-. 在將變更應用到生產環境之前，先在非生產叢集中進行測試。
-. 套用變更後，請確認控制器可擴充性已啟用。
+. 執行 `tridentctl get backends -n trident` 並附註每個後端的驅動程式類型。
+. 確認所有驅動程式都會出現在您的 Trident 版本支援的驅動程式清單中。
+. 如果任何驅動程式不在支援清單中，請停止。在移除這些後端或將其移轉至支援的驅動程式之前，請勿啟用並行。
+. 啟用後，使用  `kubectl logs -n trident deploy/trident-controller | grep -i concurrency` 檢查控制器記錄。
+. 啟用後，監控後端和 Kubernetes API 伺服器效能。
++
+** 對於需要高可擴展性的生產環境，請使用通用可用性驅動程式。
+** 大規模運作時，監控後端和控制器的效能。
+** 不要在自動化腳本中假定操作順序。
 
 
-在使用控制器可擴展性時，請遵循以下一般建議：
-
-* 對於需要高可擴展性的生產環境，請使用通用可用性驅動程式。
-* 僅在非生產環境中評估技術預覽版驅動程式。
-* 大規模運作時，監控後端和控制器的效能。
-* 不要在自動化腳本中假定操作順序。
 

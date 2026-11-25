@@ -162,6 +162,9 @@ NOTE: 如果 PVCS 連接到一個或多個 Pod ，您必須關閉所有對應的
 | 「PlitOnClone」 | 建立複本時、從其父複本分割複本 | 「假」 
 
 
+| `cloneSplitDelay` | 在快照刪除期間，Trident 開始拆分保持快照繁忙狀態的 Clone 之前等待的秒數。預設值為  `86400` 秒（24 小時）。如果設定為預設值或更高，當 ONTAP 傳回「快照繁忙」錯誤時，Trident 將套用指數退避，初始時間為 5 分鐘，上限為 1 小時；在指定時間間隔內重試不會呼叫 ONTAP。低於  `86400` 時，Trident 會在每次 CSI 重試時呼叫 ONTAP，且不使用退避機制。 | `86400` 
+
+
 | 加密 | 在新磁碟區上啟用 NetApp Volume Encryption （ NVE ）；預設為 `false`。必須在叢集上授權並啟用NVE、才能使用此選項。如果在後端啟用 NAE 、則 Trident 中配置的任何 Volume 都將啟用 NAE 。如需更多資訊、請參閱link:../trident-reco/security-reco.html["Trident 如何與 NVE 和 NAE 搭配運作"]：。 | 「假」 
 
 

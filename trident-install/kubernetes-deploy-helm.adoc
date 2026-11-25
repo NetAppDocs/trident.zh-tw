@@ -257,7 +257,12 @@ WARNING: 請勿移除 values.yaml 檔案的預設關聯性。當您想要提供�
 
 
 | `enableConcurrency`  a| 
-啟用並行 Trident 控制器作業，以提高處理量。如需支援驅動程式的詳細資訊，請參閱連結：https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。
+啟用並行 Trident 控制器作業，以提高處理量。
+
+
+WARNING: 您必須在 Trident 安裝期間或更新現有部署時明確啟用此選項。
+
+如需支援驅動程式的詳細資訊，請參閱連結： https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[控制器擴充性文件]。
 | 錯 
 
 

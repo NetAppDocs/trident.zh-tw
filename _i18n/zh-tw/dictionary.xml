@@ -53,7 +53,6 @@
   <block id="02a100b04add3b90fddef64499e825a2" category="list-text">建議啟用SVM的64位元NFSv3識別碼。</block>
   <block id="0c0f6724044ed44fb85d2ce3193cb7c3" category="section-title">範例ONTAP ：功能組態檔</block>
   <block id="ffe54c343031d16e77db73e2d950e277" category="section-title">元件軟體組態</block>
-  <block id="3afcd136a7bffa20fc39ba6581412cd2" category="paragraph">除了全域組態值之外、使用Element軟體（NetApp HCI / SolidFire）時、也可使用這些選項。</block>
   <block id="06981b2729b4b522b21d903c7738a2ca" category="cell">端點</block>
   <block id="955f5caa2495689258902533d1a6cd44" category="cell">《VIP》</block>
   <block id="c61f15977fe4efa0866eea87fb740cda" category="paragraph">iSCSI IP位址和連接埠</block>
@@ -239,7 +238,6 @@
   <block id="1a031eecbce49366e550273b9321b909" category="cell">《不」</block>
   <block id="b5585f3f9b45f391fee5dd15e6516450" category="cell">效能附註（銀、銅）</block>
   <block id="e9c3828cd06711f9036bb4ce862a32c5" category="doc">Volume快照</block>
-  <block id="9dbabbadda024bb7b1d0db43ab31b45f" category="list-text">對於「Poolidfire - san」驅動程式、每個PV對應至NetApp Element 在該軟體/NetApp HCI叢集上建立的LUN。Volume Snapshot以基礎LUN的元素快照來表示。這些快照是時間點複本、只佔用少量系統資源和空間。</block>
   <block id="b4621305109716b02eed0cf25fabab13" category="doc">Volume存取群組</block>
   <block id="33911b1eec54b4b5a7fbc504e6569989" category="inline-link">Volume存取群組</block>
   <block id="89c3bcf0ecc1114f8d19734d9156cb40" category="doc">資源配置</block>
@@ -492,8 +490,6 @@
   <block id="c0417f5bbd54c5dc1c3704d6b566fcf3" category="list-text"><block ref="c0417f5bbd54c5dc1c3704d6b566fcf3" category="inline-link-macro-rx"></block></block>
   <block id="87dc0337d3ded2211d9b01c32e22d90d" category="doc">設定後端</block>
   <block id="2acbb5dd492d792d00383b0c76ade4ad" category="list-text"><block ref="2acbb5dd492d792d00383b0c76ade4ad" category="inline-link-macro-rx"></block></block>
-  <block id="f2733a323df72dea4b230205225bdc13" category="inline-link-macro">設定NetApp HCI 一個不只是功能的SolidFire 後端</block>
-  <block id="b1064b6f7a5906eac23601dc24ba95a8" category="list-text"><block ref="b1064b6f7a5906eac23601dc24ba95a8" category="inline-link-macro-rx"></block></block>
   <block id="a3610578ce54198653d7e0b2cc53c05d" category="inline-link-macro">使用ONTAP 功能不一的Cloud Volumes ONTAP NAS驅動程式來設定後端</block>
   <block id="f4f833852bac4217eff92d53c1bd24dc" category="list-text"><block ref="f4f833852bac4217eff92d53c1bd24dc" category="inline-link-macro-rx"></block></block>
   <block id="df7d9b009cdb0a2623872cb3f905e161" category="list-text"><block ref="df7d9b009cdb0a2623872cb3f905e161" category="inline-link-macro-rx"></block></block>
@@ -587,7 +583,6 @@
   <block id="c11257eff6563de2c05e353770c514ca" category="cell">欄位說明</block>
   <block id="93c5bebdea9c94a0740fe6fd9bb250f0" category="paragraph">ClientID</block>
   <block id="012e85295e2f1f744cfb8757f8dd4830" category="paragraph">應用程式註冊的用戶端ID</block>
-  <block id="25de05ab7f10e99b499db62e0b89ad33" category="cell">元素（NetApp HCI / SolidFire）</block>
   <block id="2a6ba72e93aa7fa676d07973ed2716bb" category="paragraph">端點</block>
   <block id="41eba2d95ecaf35c8bd3a972c263ffe4" category="paragraph">MVIP、適用於SolidFire 採用租戶認證的不含用戶身分證明的叢集</block>
   <block id="253b40ae359ba25b56231803430c4873" category="cell">ONTAP</block>
@@ -623,7 +618,6 @@
   <block id="24ca391029d6df294c5d5b8f1fe5b4eb" category="summary">瞭解如何使用ONTAP NetApp NAS驅動程式設定功能的功能。ONTAP</block>
   <block id="4d80e2460d711b841338dfbeea2ca8c1" category="paragraph">深入瞭解如何使用ONTAP 功能性和功能性NAS驅動程式來設定功能性的後端。ONTAP Cloud Volumes ONTAP</block>
   <block id="d1d184cecc23825cff20fabf3cdfb862" category="list-text">支援的儲存系統、可執行Element軟體。</block>
-  <block id="4055116469942da7f6ed83abcf57d0a4" category="list-text">提供給NetApp HCI / SolidFire叢集管理員或租戶使用者的認證、以管理磁碟區。</block>
   <block id="d5fa5f22855b065d96647dfb0c06d685" category="inline-link-macro">工作節點準備資訊</block>
   <block id="02017e70674a0c740b2b95fbb0cc2aa1" category="paragraph">無檔案系統。原始區塊裝置。</block>
   <block id="b07ca7de83de58a699966c9bc9003020" category="cell">儲存設備（iSCSI）IP位址和連接埠</block>
@@ -854,11 +848,6 @@
   <block id="36588ac65dcdb9b93916fb0ab708edb3" category="list-text"><block ref="36588ac65dcdb9b93916fb0ab708edb3" category="inline-link-rx"></block></block>
   <block id="ca7ab5ec4cba84fbef55956bb38759ce" category="paragraph">*元件軟體*</block>
   <block id="e809d9f88c2933195c4d2ab379c1b5dc" category="inline-link">設定SolidFire 適用於Linux的功能</block>
-  <block id="d64280eb12d42bb67976ffba6d268e7b" category="paragraph">*《*》NetApp HCI</block>
-  <block id="3bc72bedcc42d144356d4f933c48485d" category="inline-link">部署先決條件NetApp HCI</block>
-  <block id="85bfffc1a1f7aaabd6cf58841640c308" category="list-text"><block ref="85bfffc1a1f7aaabd6cf58841640c308" category="inline-link-rx"></block></block>
-  <block id="b52e411998b7d3a95ad5bd8a320bf271" category="inline-link">存取NetApp部署引擎</block>
-  <block id="9d0da73b02655dd7861121905db229e2" category="list-text"><block ref="9d0da73b02655dd7861121905db229e2" category="inline-link-rx"></block></block>
   <block id="9aaca8cfd79770bc4944ccc477e37141" category="paragraph">*應用程式最佳實務做法資訊*</block>
   <block id="27a5e02bc2fadee43ace94805739a0c8" category="inline-link">MySQL ONTAP 的最佳實務做法</block>
   <block id="17efdd7d210511985714be299d595292" category="inline-link">MySQL SolidFire 的最佳實務做法</block>
@@ -892,7 +881,6 @@
   <block id="b483d59c54aea739f0806cf2f30c057e" category="paragraph">如以上表格所示、「ONTAP-NAS」與「ONTAP-NAS經濟」之間的大部分功能都相同。不過、由於「ONTAP - NAS經濟」驅動程式限制了以每個PV精細度控制排程的能力、因此這可能會特別影響您的災難恢復與備份規劃。對於想要在ONTAP 不支援的儲存設備上使用永久虛擬複製功能的開發團隊、只有在使用「ONTAP-NAS」、「ONTAP-SAN」或「ONTAP-SAN經濟」驅動程式時、才有可能做到這一點。</block>
   <block id="45f7f2e55c0930a28d1a9e481e602a09" category="admonition">「Poolidfire - san」驅動程式也能複製PVCS。</block>
   <block id="986d46700a93c1b67573285912b2a857" category="paragraph">支援資料控管功能、並提供企業級的儲存功能、適用於各種使用案例、包括檔案共用、區塊層級儲存設備（NFS、SMB / CIFS及iSCSI）Cloud Volumes ONTAP 。Cloud Volume ONTAP 的相容驅動程式為「ONTAP-NAS」、「ONTAP-NAS經濟」、「ONTAP-SAN」和「ONTAP-SAN經濟」。適用於ONTAP Azure的Cloud Volume供應、適用於ONTAP GCP的Cloud Volume供應。</block>
-  <block id="e040ac9827d856d3ad8ae9ac0da92295" category="paragraph">NetApp HCI / SolidFire平台搭配使用的「Poolidfire」驅動程式、可協助管理員根據QoS限制、為Trident設定元素後端。如果您想要設計後端、以便針對Trident提供的磁碟區設定特定的QoS限制、請在後端檔案中使用「type」參數。管理員也可以使用「limitVolume Siz」參數、限制儲存設備上可建立的磁碟區大小。目前、磁碟區大小調整和磁碟區複寫等元素儲存功能不支援使用「Poolidfire - san」驅動程式。這些作業應透過Element Software Web UI手動完成。</block>
   <block id="77e9d6f249e4626d5b5c3aec863459d3" category="cell">驅動程式SolidFire</block>
   <block id="9ef2bbb12ff72558472202561a25058d" category="cell">CHAP</block>
   <block id="0929973a1c9993903f6193add75b3fcf" category="cell">是註腳：2[]</block>
@@ -979,7 +967,6 @@
   <block id="6c13e62eb53f29e7794d3807369299d2" category="section-title">部署度量服務</block>
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="doc">安全性</block>
   <block id="f40aef657c875e42158050f63dcfbb6f" category="section-title">使用CHAP驗證搭配ONTAP 使用支援SAN的功能</block>
-  <block id="d4e0ad8fd8e11d87eb431051692db344" category="section-title">使用CHAP驗證NetApp HCI 搭配不景和SolidFire 不景的後端</block>
   <block id="5ff3faebb0ff710340bdbee89a4667ad" category="doc">與營運者一起升級</block>
   <block id="4ab464bddccdcbc36fab4cea802025f9" category="list-text">從資訊清單建立「TridentOrchestrator」CRD。</block>
   <block id="2a21586f7990f8cb0f8951cd2ef7bc3b" category="doc">使用tridentctl進行升級</block>
@@ -1197,9 +1184,6 @@
   <block id="27bb76bfb1e4f9966c31f5042348cd1e" category="section-title">Element軟體</block>
   <block id="231afe47f3f37d3808096b36c28b4ded" category="inline-link">元素</block>
   <block id="1fdf61a8f946268990d8e15dd9069a6d" category="paragraph"><block ref="eca39b018af81e7b5c8e71b5b4aa3790" category="inline-link-rx"></block> 儲存管理員可藉由保證效能、並簡化及簡化儲存設備佔用空間、來整合工作負載。搭配API來實現儲存管理所有層面的自動化、Element可讓儲存管理員以更少的心力完成更多工作。</block>
-  <block id="08edd2123939d5309dced149763a50ee" category="section-title">NetApp HCI</block>
-  <block id="25f221cc63a7e1fa55b05c29420a72a2" category="paragraph"><block ref="2841e7defe3939e68d83d007d1ad666b" category="inline-link-rx"></block> 將例行工作自動化、讓基礎架構管理員能夠專注於更重要的功能、進而簡化資料中心的管理與規模。</block>
-  <block id="be17f8b9c728a6cb61cad5a2609b3888" category="paragraph">Trident完全支援此功能。NetApp HCITrident可直接針對底層NetApp HCI 的資訊儲存平台、為容器化應用程式配置及管理儲存設備。</block>
   <block id="261addf78c7b2c961032b3dd08ba0b1f" category="cell">目的</block>
   <block id="69bbf3571db03f0487c04a8254d15c75" category="cell">後端通道HTTPS</block>
   <block id="10f5b805a46ea829cc3b9d8560a224ae" category="cell">Trident REST伺服器</block>
@@ -1432,7 +1416,6 @@
   <block id="dbcf7f603282c175a634104f7dbd55f2" category="paragraph">在極少數情況下、如果在建立「資源配額」物件之後安裝失敗、請先嘗試 <block ref="3bd802fb95da78515b3c3d98916ee73c" category="inline-link-macro-rx"></block> 然後重新安裝。</block>
   <block id="c4af59b1638f70f51816423f72df4dba" category="paragraph">如果這不管用、請手動移除「資源配額」物件。</block>
   <block id="c217b0ac2dd5504f79ba78b220a9c358" category="summary">NetApp以多種方式支援Trident。全年無休提供廣泛的免費自助支援選項、例如不和通路。</block>
-  <block id="6b51834314ece904405eb0ce1a6e6bd8" category="list-text">NetApp HCI / Element軟體11或更新版本</block>
   <block id="05759468b045fc55d22e8e6881dca01f" category="paragraph">** Kubernetes*</block>
   <block id="a885c202ff7951e3ed11491edbe869b2" category="inline-link-macro">GitHub問題#700</block>
   <block id="b649490c5687c23484f5e4043e17b9c5" category="list-text">修正使用Helm或Trident運算子設定Trident時、處理節點選取器的布林值和數字值的問題。（<block ref="4be853b49b0a07556a73959d38037d90" category="inline-link-macro-rx"></block>）</block>
@@ -1646,7 +1629,6 @@
   <block id="642b59503457da90c85cbb7a35e02089" category="paragraph">可用ONTAP 的支援功能包括：</block>
   <block id="e44e590e4645ab9ef08fb84f61cede17" category="section-title">背後驅動程式Cloud Volumes ONTAP</block>
   <block id="fdde450e1a16aa1461e62c6fa5ac621f" category="section-title">Amazon FSXfor ONTAP Sendbackend驅動程式</block>
-  <block id="d079959bb7c738f4e1704de5ff69b897" category="section-title">NetApp HCI / SolidFire後端驅動程式</block>
   <block id="64648abd6d020446c9c8d556a1584d71" category="section-title">背後驅動程式Azure NetApp Files</block>
   <block id="0dceb918cb4a4d7dcbe5af26d08e7657" category="section-title">特定後端使用率</block>
   <block id="ebaf90f7386ae95e7960a2fc0084116e" category="section-title">模擬QoS原則</block>
@@ -1906,7 +1888,6 @@
   <block id="71f5771dab663d80ba4dad1627e3386a" category="sidebar">升級總覽</block>
   <block id="301ebdf8067a213d5a55c65fbb488290" category="sidebar">安全性建議</block>
   <block id="58834b137fd6fa7a9ca23468a5c91fd6" category="sidebar">準備進行設定</block>
-  <block id="6fc0b7515ecca271c88eae4a685da613" category="sidebar">不含SolidFire NetApp HCI</block>
   <block id="df7dec428425115b59101028bbebe58c" category="list-text">請勿使用<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 如果您預期需要資料保護、災難恢復或行動性、</block>
   <block id="f5d176b3de4662ca3603a69ab08bc166" category="paragraph">NAS選項、可存取已配置的NFS Volume。</block>
   <block id="053b422d907cb55ac105c173adde1080" category="paragraph">NFS支援<block ref="1d770934d44de09b0d24f04fd01708ba" prefix=" " category="inline-code"></block> 和<block ref="4913a9178621eadcdf191db17915fbcb" prefix=" " category="inline-code"></block> 安全樣式：預設值為<block ref="4913a9178621eadcdf191db17915fbcb" prefix=" " category="inline-code"></block>。</block>
@@ -2637,7 +2618,6 @@
   <block id="29ec7bd31b1a1379b78d9898d947d73d" category="paragraph"><block ref="c5e53d3a8d8d3c363071213b1e4da969" category="inline-link-rx"></block> 是採用NetApp技術的企業級Azure檔案共享服務。您可以在Azure原生環境中執行最嚴苛的檔案型工作負載、並享有NetApp所提供的效能與豐富資料管理功能。</block>
   <block id="047d03a544a1cc3e86aff90177fbd63a" category="paragraph"><block ref="003ebe68b90d9dc2aab9b61b702f9f9b" category="inline-link-macro-rx"></block> 是一款純軟體的儲存應用裝置、可在ONTAP 雲端上執行功能完善的資料管理軟體。</block>
   <block id="7630fd61eebe4d79cfa82d81963940d7" category="paragraph"><block ref="eca39b018af81e7b5c8e71b5b4aa3790" category="inline-link-rx"></block> 儲存管理員可藉由保證效能、並簡化及簡化儲存設備佔用空間、來整合工作負載。</block>
-  <block id="d2a67136c7c7e990d18b8e71635d0395" category="paragraph"><block ref="59c437b3f3e5b14b78b208acb3b663e2" category="inline-link-macro-rx"></block> 將例行工作自動化、讓基礎架構管理員能夠專注於更重要的功能、進而簡化資料中心的管理與規模。</block>
   <block id="7b02ea300aef2e0bff0d7f6111053284" category="example-title">NetApp ONTAP</block>
   <block id="c034280f677ad8e09361e26a1f0d8b2e" category="paragraph"><block ref="8c73590b5c61238f85244f0e29214d94" category="inline-link-macro-rx"></block> 是 NetApp 多重傳輸協定、統一化的儲存作業系統、可為任何應用程式提供進階的資料管理功能。</block>
   <block id="ee4805b45f3a791791c675c82c73c1b6" category="paragraph"><block ref="081bcd7924bd528b9799fd1b1389158c" prefix="" category="inline-code"></block></block>
@@ -3017,7 +2997,6 @@
   <block id="e476cbfc1ce1aee033e17376d6942cf3" category="paragraph">您可以在每個版本的通知檔中、檢閱 NetApp 軟體 for Trident 中使用的協力廠商版權和授權、網址為：<block ref="4a3c8c5a408c6db1c44c04391a8a0a2f" category="inline-link-rx"></block>。</block>
   <block id="52eb48d8202a6d184f86997bcbd937cf" category="summary">Trident 中的資源配置有兩個主要階段。第一階段會將儲存類別與一組適當的後端儲存資源池建立關聯、並在進行資源配置之前做好必要準備。第二階段包括磁碟區建立本身、需要從與擱置磁碟區的儲存類別相關的儲存池中選擇儲存池。</block>
   <block id="90bec6679868d1d43c3f2f5d9905165f" category="paragraph">將後端儲存集區與儲存類別建立關聯、需要同時仰賴儲存類別所要求的屬性及其<block ref="c614017642b6cfd9e6a25c7df122d917" prefix=" " category="inline-code"></block>、<block ref="145d1b89a9f9ed8bdc16d1f7a814cace" prefix=" " category="inline-code"></block>和<block ref="7df974d787ead594df017a11672f2f0e" prefix=" " category="inline-code"></block>清單。當您建立儲存類別時、Trident會比較每個後端所提供的屬性和集區、以及儲存類別所要求的屬性和集區。如果儲存池的屬性和名稱符合所有要求的屬性和集區名稱、 Trident 會將該儲存集區新增至該儲存類別的適當儲存集區集。此外、 Trident 也會將清單中列出的所有儲存資源池新增至該集區<block ref="145d1b89a9f9ed8bdc16d1f7a814cace" prefix=" " category="inline-code"></block>、即使其屬性無法滿足所有或任何儲存類別的要求屬性。您應該使用此<block ref="7df974d787ead594df017a11672f2f0e" prefix=" " category="inline-code"></block>清單來覆寫及移除儲存資源池、以供儲存類別使用。每次新增後端時、 Trident 都會執行類似的程序、檢查其儲存資源池是否符合現有儲存類別的要求、並移除任何標記為排除的儲存資源池。</block>
-  <block id="252902d6f7f664b44722075296d3ce49" category="paragraph">然後， Trident 會使用儲存類別與儲存資源池之間的關聯來決定資源配置磁碟區的位置。當您建立磁碟區時、 Trident 會先取得該磁碟區儲存類別的儲存資源池集區、如果您為該磁碟區指定傳輸協定、 Trident 會移除無法提供所要求傳輸協定的儲存資源池（例如、 NetApp HCI / SolidFire 後端無法提供檔案型磁碟區、而 ONTAP NAS 後端無法提供區塊型磁碟區）。Trident 會隨機排列此結果集的順序、以利平均分配磁碟區、然後逐一重複執行、然後嘗試在每個儲存池上佈建磁碟區。如果某個項目成功、則會成功傳回、並記錄程序中發生的任何故障。Trident 只有在 * 無法在 * 所有 * 上配置可用於所要求儲存類別和傳輸協定的儲存集區時、才會傳回故障 * 。</block>
   <block id="6cba37a64b3872e40e12212479ca8ece" category="summary">深入瞭解 Trident 如何處理其驅動程式的磁碟區快照建立。</block>
   <block id="e5200dca1b3eb1315befdc6f874d5143" category="list-text">使用<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block>和<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block>驅動程式時、 ONTAP 快照是 FlexVol 的時間點複本、會佔用 FlexVol 本身的空間。這可能會產生磁碟區中的可寫入空間量、以便在建立/排程快照時縮短時間。解決此問題的一種簡單方法、就是透過Kubernetes調整大小來擴充磁碟區。另一個選項是刪除不再需要的快照。刪除透過 Kubernetes 建立的 Volume Snapshot 時、 Trident 會刪除相關的 ONTAP 快照。不透過Kubernetes建立的支援快照也可以刪除。ONTAP</block>
   <block id="962da67bee9575fc006f5d69c948f63a" category="summary">虛擬集區在 Trident 的儲存後端和 Kubernetes 的 StorageClasses 之間提供抽象層。管理員可透過通用的後端不受後端限制的方式、定義各個層級的位置、效能及保護、而無需使用StorageClass來指定要用於符合所需條件的實體後端、後端集區或後端類型。</block>
@@ -3106,7 +3085,6 @@
   <block id="b1779edf31deaecac634566a2a377f62" category="paragraph">Trident 是符合 Container Storage Interface （ CSI ）規範的動態儲存協調器<block ref="c4f47b2d4c7b6c009c3ed9bc1f952dce" category="inline-link-macro-rx"></block>、可與原生整合。Trident 會在叢集中的每個工作節點上、以單一控制器 Pod 加上節點 Pod 的形式執行。如 <block ref="9f6208219ae600271f6632db354451ed" category="inline-link-macro-rx"></block> 需詳細資訊、請參閱。</block>
   <block id="d613d80a6fcacbbceeb665fc5b0846f0" category="inline-link-macro">部署 Trident for Docker</block>
   <block id="5b6cbf8e3be454064a322ad7f9c47cc2" category="paragraph">Trident 也可直接整合 NetApp 儲存平台的 Docker 生態系統。NetApp Docker Volume 外掛程式（ nDVP ）支援從儲存平台到 Docker 主機的儲存資源配置與管理。如 <block ref="168e02b8c5756e29b56aa79aa4a1b715" category="inline-link-macro-rx"></block> 需詳細資訊、請參閱。</block>
-  <block id="ad82bf93e4b28ad012a8be09e30d3d59" category="paragraph">Trident可直接針對底層NetApp HCI 的資訊儲存平台、為容器化應用程式配置及管理儲存設備。</block>
   <block id="10f0fa4079121b371145e16713fdbb44" category="section-title">Trident</block>
   <block id="c14b72fed21fd4eafddae164ba8081d0" category="paragraph"><block ref="41274746a612585e32637b095dd7555b" category="inline-link-rx"></block>讓企業更容易管理、保護及移動在公有雲和內部部署環境中、 Kubernetes 上執行的資料豐富容器化工作負載。Trident 使用經實證且廣泛的 NetApp 儲存產品組合中的 Trident 、在公有雲和內部部署中配置並提供永續的容器儲存設備。此外、它還提供一組豐富的進階應用程式感知資料管理功能、例如Snapshot、備份與還原、活動記錄、以及資料保護、災難/資料恢復、資料稽核、以及Kubernetes工作負載的移轉使用案例的主動複製。</block>
   <block id="8c33c0d65f9f2a648eb30a9703072383" category="doc">Trident 快速入門</block>
@@ -3336,7 +3314,6 @@
   <block id="ed6f39ab5224d264f94fc4324f391366" category="paragraph">儲存管理員能夠在ONTAP 整個叢集中的集合體和控制器之間、不中斷營運地將磁碟區移至儲存使用者。只要目的地 Aggregate 是 Trident 使用的 SVM 具有存取權、此作業就不會影響 Trident 或 Kubernetes 叢集。重要的是、如果新增 Aggregate 至 SVM 、則需要重新將後端新增至 Trident 以重新整理。這會觸發 Trident 重新清查 SVM 、以便辨識新的 Aggregate 。</block>
   <block id="aec7eb75babd44ee65e8fe4e8f0b1096" category="paragraph">不過、 Trident 並不自動支援在後端之間移動磁碟區。這包括在同一個叢集中的 SVM 之間、叢集之間或不同的儲存平台上（即使該儲存系統是連線至 Trident 的儲存系統）。</block>
   <block id="16c30c56fe00d20f49bb055490dff7aa" category="paragraph">如果將磁碟區複製到其他位置、則可使用 Volume 匯入功能將目前的磁碟區匯入 Trident 。</block>
-  <block id="6b810970c1e58f8070c318df43054f6c" category="paragraph">使用 ONTAP 和<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>驅動程式時、請使用命令<block ref="5b139f5309999fcf6a4bbc8389cbc865" prefix=" " category="inline-code"></block>將現有的磁碟區匯入 Kubernetes 、以便由 Trident 管理。匯入 Volume 命令中使用的 PVC YAML 或 JSON 檔案會指向將 Trident 識別為資源配置程式的儲存類別。使用NetApp HCI / SolidFire後端時、請確定磁碟區名稱是唯一的。如果磁碟區名稱重複、請將磁碟區複製成唯一名稱、以便磁碟區匯入功能能夠區分它們。</block>
   <block id="4cb042ac9491457dd22d7368d4fa27c1" category="paragraph">執行上述命令時、 Trident 會在後端找到該 Volume 並讀取其大小。它會自動新增（並在必要時覆寫）已設定的 PVC Volume Size 。然後 Trident 建立新的 PV 、 Kubernetes 會將 PVC 與 PV 連結起來。</block>
   <block id="e8b2e1fd32346fcd38f11f84cd51d409" category="paragraph">在您的主機/庫存檔案中定義適當的可Ansible變數後、使用Ansible部署服務。如果您是在OpenShift安裝時間進行部署、則會自動建立及使用PV。如果您是使用元件教戰手冊進行部署、則在安裝 OpenShift 之後、 Ansible 會建立所需的任何 PVCS 、並在 Trident 為其提供儲存設備之後、部署服務。</block>
   <block id="d6e925b1fae42b853ba04f3810c28628" category="summary">您可以啟用 Linux 統一金鑰設定（ LUKS ）來加密 Trident 上的 ONTAP SAN 和 ONTAP SAN 經濟磁碟區。Trident 支援磁碟區大小調整和 LUKS 加密磁碟區的金鑰（複雜密碼）旋轉。</block>
@@ -3349,7 +3326,6 @@
   <block id="7d4a55ae858dcca9ad616f33e6035cc6" category="paragraph">請務必防止應用程式、應用程式管理員、使用者和管理應用程式存取 Trident 物件定義或 Pod 、以確保可靠的儲存設備、並封鎖潛在的惡意活動。</block>
   <block id="59eb6cc525324355d85d541c963c8697" category="paragraph">要將其他應用程序和用戶與 Trident 分開，請始終在其自己的 Kubernetes 命名空間中安裝 Trident <block ref="47cb44be55a0dffa15dfc900a4c687be" prefix="(" category="inline-code"></block>）。將 Trident 置於自己的命名空間中、可確保只有 Kubernetes 管理人員能夠存取 Trident Pod 、以及儲存在命名 CRD 物件中的成品（例如後端和 CHAP 機密、如果適用）。您應確保只允許系統管理員存取 Trident 命名空間、進而存取<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block>應用程式。</block>
   <block id="9d9837d692b44e524c96b427964bea85" category="paragraph">Trident 支援 ONTAP SAN 工作負載的 CHAP 型驗證（使用<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block>和<block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block>驅動程式）。NetApp 建議在主機和儲存後端之間使用 Trident 的雙向 CHAP 進行驗證。</block>
-  <block id="a77f6a8d6a33d8d8102cdeed9631b96d" category="paragraph">NetApp建議部署雙向CHAP、以確保主機與NetApp HCI 支援功能及SolidFire 支援功能之間的驗證。Trident 使用的是每個租戶包含兩個 CHAP 密碼的秘密物件。安裝 Trident 時、它會管理 CHAP 機密、並將其儲存在相關 PV 的 CR 物件中<block ref="3ddc70b4b408f6dd5bbd5fe7d6008993" prefix=" " category="inline-code"></block>。建立 PV 時、 Trident 會使用 CHAP 機密來啟動 iSCSI 工作階段、並透過 CHAP 與 NetApp HCI 和 SolidFire 系統通訊。</block>
   <block id="99dfe9c8c9bd791b7382d67a440c38be" category="admonition">由 Trident 建立的磁碟區不會與任何 Volume 存取群組相關聯。</block>
   <block id="9559c7656e8a28d235478856aa8e44ce" category="section-title">搭配 NVE 和 NAE 使用 Trident</block>
   <block id="4a8deb2ba46901e5599a8d9ca85ca254" category="list-text">如果在後端上啟用 NAE 、則 Trident 中配置的任何 Volume 都將啟用 NAE 。</block>
@@ -3486,7 +3462,6 @@
   <block id="db432089fc07064a10ae6334c0db7e97" category="admonition"><block ref="1f2a94e142bf020b1f7c6297ec12413f" prefix="" category="inline-code"></block>用於提供每個後端的區域和區域清單。這些區域和區域代表StorageClass中可提供的允許值清單。對於包含後端所提供區域和區域子集的 StorageClasses 、 Trident 會在後端建立磁碟區。</block>
   <block id="f8d5cb4864ad5d339fb567af550ff371" category="paragraph">在上面提供的 StorageClass 定義中<block ref="086b513e7d83c4cf32a8bd3550679276" prefix=" " category="inline-code"></block>，設置爲<block ref="ed783cfa871a96ff337b1ae9a5f8bfa5" prefix=" " category="inline-code"></block>。在Pod中引用此StorageClass所要求的PVCS之前、系統不會對其採取行動。此外、還<block ref="df6ccab784b5892507a7d11443254dc8" prefix=" " category="inline-code"></block>提供要使用的區域和區域。StorageClass 會<block ref="a88a8ddf9fecacf26383a3c60dc3e5fb" prefix=" " category="inline-code"></block>在上述定義的後端建立 PVC<block ref="e3ed370204229201f6df345a5a590519" prefix=" " category="inline-code"></block> 。</block>
   <block id="48dec026afe488df8faca35c5c3a39ea" category="summary">瞭解如何在您的Trident安裝中建立及使用Element後端。</block>
-  <block id="e3bf4f4da0c5a0a22b37a23b20b2789f" category="paragraph">瞭解如何在 Trident 安裝中建立和使用元素後端。</block>
   <block id="55d12319f030354c3d3da130783340d4" category="paragraph">Trident 提供<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>儲存驅動程式以與叢集通訊。支援的存取模式包括： _ReadWriteOnce_ （ rwo ）、 _ReadOnlyMany （ ROX ）、 _ReadWriteMany （ rwx ）、 _ReadWriteOncePod （ RWOP_ ）。</block>
   <block id="d332cf1f1b1ca6601e95859b9d3b2434" category="paragraph"><block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>儲存驅動程式支援 _file_ 和 _block_ 磁碟區模式。對於<block ref="ac52cf637478f3656a1fdee5c02324fd" prefix=" " category="inline-code"></block> volemode 、 Trident 會建立一個 Volume 並建立檔案系統。檔案系統類型由StorageClass指定。</block>
   <block id="36f37bb9b250ed1fab33dfdced302bec" category="cell">使用 CHAP 驗證 iSCSI 。Trident 使用 CHAP 。</block>
@@ -3611,7 +3586,6 @@
   <block id="349d29de1123e1836103914780ffb39b" category="list-text">雖然必須在 PVC 上指定、但<block ref="e1e2a331ab1d8dccfea06fc8e04e2f5d" prefix=" " category="inline-code"></block> Trident 在匯入期間不會使用此參數。建立磁碟區時會使用儲存類別、根據儲存特性從可用的集區中選取。由於該磁碟區已經存在、因此在匯入期間不需要選取任何集區。因此、即使磁碟區存在於與 PVC 中指定的儲存類別不相符的後端或集區、匯入也不會失敗。</block>
   <block id="f610f3c991a9fe41a30dec78ba76caa8" category="paragraph">Trident 支援使用和<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block>驅動程式進行 Volume 匯入<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block>。</block>
   <block id="2bde530216fea43a4e556d3bba5dce11" category="paragraph">使用<block ref="e2b9359adf7cdd62fc784b5090c3c452" prefix=" " category="inline-code"></block>引數時、 Trident 不會重新命名磁碟區。</block>
-  <block id="df1e93e323319db2375e3d3dad7fb9cc" category="paragraph">Trident 支援使用驅動程式的 NetApp Element 軟體和 NetApp HCI Volume 匯入<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>。</block>
   <block id="49fdf43d32dad9fda984acfedf0be04f" category="admonition">Element驅動程式支援重複的Volume名稱。不過、如果有重複的磁碟區名稱、 Trident 會傳回錯誤。因應措施是複製磁碟區、提供唯一的磁碟區名稱、然後匯入複製的磁碟區。</block>
   <block id="781d7167559669ccd02b24925b4be62e" category="paragraph">Trident 支援使用驅動程式進行 Volume 匯入<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block>。</block>
   <block id="91df12d96329d2a5cdfb509205e68b38" category="summary">Trident 提供數項功能來管理您的磁碟區。瞭解 Trident 為 Volume 提供的功能。</block>
@@ -5303,8 +5277,6 @@
   <block id="4da4a3e0f754ec29e43c060199963cbd" category="paragraph">您可以將節點健康檢查操作器替換為其他節點故障偵測工具，以觸發自動故障轉移。為確保與自動故障轉移機制相容，您的自訂解決方案應：</block>
   <block id="dfd05c1b56a969544918a179001e3381" category="list-text">當偵測到節點故障時，建立 TNR，使用故障節點的名稱作為 TNR CR 名稱。</block>
   <block id="2a2b37d518733686801a2530d54597d7" category="list-text">當節點恢復且 TNR 處於成功狀態時，刪除 TNR。</block>
-  <block id="ebe6c186578862cd09512244b97d92f1" category="paragraph">建立後端時，通常可以指定一組參數。管理員無法建立具有相同儲存憑證和不同參數集的另一個後端。隨著虛擬池的引入，這個問題得到了緩解。虛擬池是在後端和 Kubernetes 儲存類別之間引入的層級抽象，以便管理員可以定義參數以及可以透過 Kubernetes 儲存類別作為選擇器引用的標籤，以與後端無關的方式。可以使用Trident為所有支援的NetApp後端定義虛擬池。此清單包括SolidFire/ NetApp HCI、 ONTAP以及Azure NetApp Files。</block>
-  <block id="916c0de3d4d309bb695b95548fba94ec" category="paragraph">Trident支援調整 NFS、iSCSI 和 FC PV 的大小。這樣使用者就可以直接透過 Kubernetes 圖層調整磁碟區的大小。所有主流NetApp儲存平台（包括ONTAP）及SolidFire/ NetApp HCI後端均可進行磁碟區擴充。為了方便日後擴展，請設定<block ref="6add71a247c8f4513060920be14857bc" prefix=" " category="inline-code"></block>到<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>在與該磁碟區關聯的 StorageClass 中。每當需要調整持久卷的大小時，請編輯以下內容：<block ref="02b011e6fe36e26e5f7365ba08bf5a48" prefix=" " category="inline-code"></block>在持久卷聲明中加入所需卷大小的註解。Trident會自動處理儲存叢集上磁碟區的大小調整。</block>
   <block id="6ac4542ab47e2e8ff87eefc61f881211" category="paragraph">磁碟區匯入功能允許將現有儲存磁碟區匯入 Kubernetes 環境。目前這得到了以下方面的支持：<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> ，<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> ，<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> ， 和<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block>司機。將現有應用程式移植到 Kubernetes 或災難復原場景中，此功能非常有用。</block>
   <block id="e438c57be651461f13b67b73c01fa461" category="paragraph">如果<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block>使用了驅動程序，請使用命令<block ref="37e8b35fb48ead6318ca6f2f83110554" prefix=" " category="inline-code"></block>將磁碟區匯入 Kubernetes 以便由Trident管理。這樣可以確保卷號的唯一性。</block>
   <block id="58c44ecb694dca809648c9bc2455e6ea" category="paragraph">NetApp Trident在使用時支援克隆卷<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block>，<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block> ， 和<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>儲存驅動程式。使用時<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block>或者<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block>驅動程式不支援克隆。從現有磁碟區建立新磁碟區將建立一個新的快照。</block>
@@ -5313,7 +5285,6 @@
   <block id="555bb4c92fdc6d6880a646909888bc5b" category="paragraph">ontap-nas、ontap-nas-economy、ontap-nas-flexgroup、ontap-san、solidfire-san、azure-netapp-files、ontap-san-economy</block>
   <block id="e48ddaf893ab9a71f2cb65cb8aaa2cf7" category="cell">ontap-nas、ontap-san、solidfire-san</block>
   <block id="d2583dd4ccd2bddbfb497981b5f2f808" category="cell">ontap-nas、ontap-nas-economy、ontap-nas-flexgroup、ontap-san、ontap-san-economy、solidfire-san、azure-netapp-files</block>
-  <block id="2da75969ae2c50dfcc7a3458269b1f39" category="paragraph">儲存池代表每個後端可用於配置的不同位置。對於ONTAP而言，這些對應於 SVM 中的聚合。對於NetApp HCI/ SolidFire，這些對應於管理員指定的 QoS 頻段。每個儲存池都有一組獨特的儲存屬性，這些屬性定義了其效能特徵和資料保護特徵。</block>
   <block id="bf2cad21c17e517de15898a65bd88f1e" category="list-text">除了ONTAP -SAN（iSCSI 和 FC）驅動程式外，還為ONTAP-NAS NFS 和ONTAP -SAN-Economy 驅動程式新增了對 CSI 磁碟區組快照的支持，v1beta1 磁碟區組快照 Kubernetes API。看<block ref="b136941d5c2c98d5e9ff86fd07e97048" category="inline-link-macro-rx"></block>。</block>
   <block id="56f5bb963efe48d3888916499768c7d6" category="list-text">增強Trident節點並發性，以提高 FCP 卷節點操作的可擴展性。</block>
   <block id="06b45a58a51e7373d67a23e9559f7c66" category="list-text">為ONTAP NAS 驅動程式新增了ONTAP AFX 支援。看<block ref="3da83682cd332597e99e50fecca154d7" category="inline-link-macro-rx"></block>。</block>
@@ -6371,7 +6342,6 @@
   <block id="7d46dc6377e8ce5df89a34c4ad4e2991" category="image-alt">Trident 附加元件啟動狀態</block>
   <block id="2c0204a63fd46aab7636df3eb5f83972" category="paragraph">使用 <block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 公用程式、您可以執行 <block ref="b5eda0a74558a342cf659187f06f746f" prefix=" " category="inline-code"></block> 命令來取得從屬磁碟區。如需詳細資訊、請參閱 link:../trident-reference/trident-cl.html<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix="[" category="inline-code"></block> 命令和選項]。</block>
   <block id="69ce754add983294c9646b227af63485" category="list-text">光纖通道協定（FCP）</block>
-  <block id="955581130750cc1758fa61171c2e0575" category="paragraph">NetApp Trident 可在公有雲或本地端，跨所有主流 NetApp 儲存平台實現儲存資源的使用與管理，包括本地端 ONTAP 叢集（AFF、FAS 和 ASA）、ONTAP Select、Cloud Volumes ONTAP、Element 軟體（NetApp HCI、SolidFire）、Azure NetApp Files、Amazon FSx for NetApp ONTAP，以及 Google Cloud NetApp Volumes。</block>
   <block id="e462982ca8759f37262a2a6a8451e97c" category="paragraph">自動磁碟區擴充功能可讓 Trident 配置的持續磁碟區能夠在已使用容量達到定義的閾值時自動擴展。此功能可降低營運開銷，並有助於防止因容量耗盡而導致的應用程式中斷。自動磁碟區擴充是使用 Autogrow Policies 實作的。Autogrow Policy 定義：</block>
   <block id="be5604670da5d8891500d723278316d1" category="list-text">非揮發性記憶體高速介面 （NVMe）</block>
   <block id="9c0055473b26fecad9098555df70ac26" category="summary">設定 Trident 從 Google Cloud NetApp Volumes 配置儲存設備。</block>
@@ -7813,15 +7783,7 @@
   <block id="020f68833f52df885c4b8f45e331b7e9" category="paragraph">將以下程式碼段新增至 SAN 後端的<block ref="b979c2934ac0b4ba3f08dabfdd1b2299" prefix=" " category="inline-code"></block>：</block>
   <block id="7a8d86b05cd11c18d46f113120caada7" category="paragraph">在 OpenShift Dedicated 上，OIDC 供應商是可以與其他 OpenShift 元件共享的。如果供應商的<block ref="ac5841a183f1202f55a9c996944ac451" prefix=" " category="inline-code"></block>清單為空，Google 會接受供應商的規範資源名稱（有或沒有<block ref="f8eae6750519389e078e1eb1bcb3d708" prefix=" " category="inline-code"></block>前綴），因此 Trident 對象無需更改供應商。請勿僅為 Trident 設定明確的對象清單。如果供應商已包含明確的對象，請在保留所有現有值的情況下附加 Trident 對象。替換清單可能會阻止其他 OpenShift 元件交換權杖。</block>
   <block id="452e40c3400d9ec421b485f7d5c57ce7" category="paragraph">如果 <block ref="cffe5abd93fbfd34748215c4c155e72e" prefix=" " category="inline-code"></block> 作業失敗，Trident 會故意保留租約，以便只有同一節點才能重試。帶有原因 <block ref="c9593e2a5dbae3a7ceaca95774bed40b" prefix=" " category="inline-code"></block> 的警告事件會記錄此故障。租約不會自動過期；系統管理員只有在確認其持有節點上沒有執行 <block ref="cffe5abd93fbfd34748215c4c155e72e" prefix=" " category="inline-code"></block> 作業後，才應移除租約。如需恢復步驟，請參閱 <block ref="3038921aa08c0ca47715c53126c137bd" category="inline-link-macro-rx"></block>。</block>
-  <block id="8386f0096f74b748da0da9d6302a5661" category="section-title">Trident 26.10.1 所需的容器映像</block>
-  <block id="aea80094b260214c9381d8718729f6ba" category="list-text">docker.io/netapp/trident:26.10.1</block>
-  <block id="4aba6ec76270b89522da8d80e83cd3c3" category="list-text">docker.io/netapp/trident-operator:26.10.1 （選用）</block>
-  <block id="08c127dadabc90ecafa19738db9c9952" category="cell"><block ref="cb97a0befade4b0b6401641936f03e89" prefix="" category="inline-code"></block></block>
-  <block id="bc1f8ef25779d594442cec413912692b" category="paragraph">在<block ref="02f3115b006f7541a477d52ea8c0f861" prefix=" " category="inline-code"></block>中，更新<block ref="66f1ae835f8af6d08da4b2603ccb40a6" prefix=" " category="inline-code"></block>以反映您的映像登錄的位置。您的 <block ref="57de9a35aeedde82408b1e047030d221" category="inline-link-macro-rx"></block> 可以位於一個登錄中，也可以位於不同的登錄中，但所有 CSI 映像必須位於同一個登錄中。例如：</block>
-  <block id="1b407f9a45a08daed18c4595b96e9bfe" category="list-text"><block ref="8e59caa61c28cc6d64e20bbf0ba3c580" prefix="" category="inline-code"></block> 如果您的所有映像都位於同一個登錄中。</block>
-  <block id="a1c6dc1b99894f8e50af62eda69a6a13" category="list-text"><block ref="4f5b117f1fd0c9c5e2675c972e134683" prefix="" category="inline-code"></block> 如果您的 Trident 映像與 CSI 映像位於不同的登錄檔。</block>
   <block id="d466686413d443b1784957e83d340b41" category="admonition">如果安裝程式未成功完成或<block ref="ce3abad3e11d6a43c5178e20a0c7d64b" prefix=" " category="inline-code"></block>沒有 *Running* 狀態，則平台未安裝。請使用<block ref="9b017020b9d48d433ec90c548e6b5c70" prefix=" " category="inline-code"></block>來<block ref="0c26927b9a8e07f011a7bc7653213d74" category="inline-link-macro-rx"></block>並疑難排解問題。</block>
-  <block id="32e050df1ec85a2f1e5df0a5f58268ec" category="list-text">使用 <block ref="cd01e1bae83933b9c59c914bc71332ac" prefix=" " category="inline-code"></block> 命令，其中 <block ref="a4b3c2e901b9e596a96af375fe1d5a7c" prefix=" " category="inline-code"></block> 反映您要升級到的版本。</block>
   <block id="65eb82fddd05e92e211e0d77aeb0e4e1" category="section-title">26.10.1 版本新增內容</block>
   <block id="24ab713b78d3325367406612bac11467" category="list-text">修正了從 Trident 25.10 或更早版本升級後，Trident 節點 pod 在啟動時強制分離使用中磁碟區的問題，此問題會導致 pod 失敗並顯示<block ref="8307b5796c66c457d6a138b37abe40c5" prefix=" " category="inline-code"></block>。</block>
   <block id="90e0d67f77c8a5ec012e93f3be5c8331" category="list-text">包含至少一個<block ref="c5f14b2142014dc234282a513132bad4" category="inline-link-rx"></block>的 Azure<block ref="d5189de027922f81005951e6efe0efd5" prefix=" " category="inline-code"></block>。<block ref="d5189de027922f81005951e6efe0efd5" prefix=" " category="inline-code"></block>參數必須在後端組態檔案的最上層指定。在虛擬集區中指定的位置值將被忽略。</block>
@@ -7945,4 +7907,36 @@
   <block id="d0ac9b93d6abf70c9d08992a81176f8a" category="list-text">啟用後，使用 <block ref="8e2b0b24a8b447cbe2bd763f0c39872b" prefix=" " category="inline-code"></block> 檢查控制器記錄。</block>
   <block id="2dc11fec2fedacf3c4fc55861afb6a28" category="list-text">啟用後，監控後端和 Kubernetes API 伺服器效能。</block>
   <block id="52a1e17b2cf234e9d16ad9ae6b10c8ee" category="cell">用於選擇 <block ref="39eea648dab96b0ee6022dabb38bc420" prefix=" " category="inline-code"></block> 用於 iSCSI 、 <block ref="eac89e2640666fd1076a776e4b748fae" prefix=" " category="inline-code"></block> 用於 NVMe/TCP ，或 <block ref="0f64d0456878c73cbec1ccea842a6f14" prefix=" " category="inline-code"></block> 用於透過 Fibre Channel （FC）的 SCSI 。附註：此 <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 驅動程式僅支援 iSCSI <block ref="39eea648dab96b0ee6022dabb38bc420" prefix="(" category="inline-code"></block> ）。</block>
+  <block id="70811239de09d52127e165a298e2e757" category="paragraph">Trident 接著會利用儲存設備類別和儲存資源池之間的關聯，來決定要在何處資源配置 Volume 。當您建立 Volume 時， Trident 首先會取得該 Volume 儲存設備類別的儲存資源池集合，如果您為 Volume 指定了協定， Trident 會移除那些無法提供所要求協定的儲存資源池（例如， SolidFire 後端無法提供以檔案為基礎的 Volume ，而 ONTAP NAS 後端無法提供以區塊為基礎的 Volume ）。Trident 會將此結果集合的順序隨機化，以促進 Volume 的均勻經銷，然後逐一查看該集合，依序嘗試在每個儲存資源池上資源配置 Volume 。如果在其中一個成功，它就會成功傳回，並記錄過程中遇到的任何故障。只有當 Trident 無法在所有適用於所要求儲存設備類別和協定的儲存資源池上進行資源配置時，才會傳回故障。</block>
+  <block id="687a1529708474ea7d3a5866eb50be35" category="list-text">對於 <block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 驅動程式，每個 PV 都會對應到在 Element 軟體叢集上建立的 LUN。VolumeSnapshots 是由底層 LUN 的 Element 快照所表示。這些快照是時間點複本，僅佔用少量的系統資源和空間。</block>
+  <block id="a6b61453641aa5dbb0b0b5ab1d249110" category="paragraph">除了全域組態值之外，在使用 Element 軟體（SolidFire）時，可以使用這些選項。</block>
+  <block id="9ff5cf73f2d65586af06fd3c7407a3c4" category="paragraph">NetApp Trident 支援在公有雲或內部部署的所有熱門 NetApp 儲存平台上使用與管理儲存資源，包括內部部署 ONTAP 叢集（AFF、FAS 和 ASA）、ONTAP Select、Cloud Volumes ONTAP、Element 軟體（SolidFire）、Azure NetApp Files、Amazon FSx for NetApp ONTAP，以及 Google Cloud NetApp Volumes。</block>
+  <block id="31086afaff342bdc0e05da100d650009" category="list-text">Element 軟體 11 或更高版本，包括 SolidFire（支援至 2028 年 10 月）</block>
+  <block id="0e743a29adb55976b8182f696dd5aafd" category="section-title">Trident 26.10.2 所需的容器映像</block>
+  <block id="e6783c89cc3047e6046eebb9b1b179f9" category="list-text">docker.io/netapp/trident:26.10.2</block>
+  <block id="d1ae1eeb21a0e70f6584df779fe53d7e" category="list-text">docker.io/netapp/trident-operator:26.10.2 （選用）</block>
+  <block id="980899104386da8629f9f3afb1062d7d" category="cell"><block ref="1d5535d2f8f26de08292adb7420fbe6f" prefix="" category="inline-code"></block></block>
+  <block id="b0e60ecc813b8f0b9cd09cf4869e98b7" category="paragraph">在<block ref="02f3115b006f7541a477d52ea8c0f861" prefix=" " category="inline-code"></block>中，更新<block ref="216ac1544c9dfa9536b98f378976c801" prefix=" " category="inline-code"></block>以反映您的映像登錄的位置。您的 <block ref="57de9a35aeedde82408b1e047030d221" category="inline-link-macro-rx"></block> 可以位於一個登錄中，也可以位於不同的登錄中，但所有 CSI 映像必須位於同一個登錄中。例如：</block>
+  <block id="2c51e34a8d358d6a42aec5bf212db30a" category="list-text"><block ref="8314b314e14595e8cc77048fc509789b" prefix="" category="inline-code"></block> 如果您的所有映像都位於同一個登錄中。</block>
+  <block id="0e9de1e714477310524024474ba72890" category="list-text"><block ref="4770d06656a4ebaf8fa5313290002b00" prefix="" category="inline-code"></block> 如果您的 Trident 映像與 CSI 映像位於不同的登錄檔。</block>
+  <block id="dde4bca637e5dabd12144faee8f74dc3" category="list-text">使用 <block ref="cd01e1bae83933b9c59c914bc71332ac" prefix=" " category="inline-code"></block> 命令，其中 <block ref="5b189138085352889687069aba3b9440" prefix=" " category="inline-code"></block> 反映您要升級到的版本。</block>
+  <block id="5894b684573b82d6c7c7d5825f2350f2" category="section-title">Element 軟體後端驅動程式</block>
+  <block id="ab46d336ef8792dd4570e64c1ba13846" category="paragraph">此<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 驅動程式可協助系統管理員根據 QoS 限制設定 Trident 的 Element 後端。如果您希望設計後端以對 Trident 資源配置的 Volume 設定特定的 QoS 限制，請在後端檔案中使用 <block ref="599dcce2998a6b40b1e38e8c6006cb0a" prefix=" " category="inline-code"></block> 參數。系統管理員也可以使用 <block ref="e083f2ed1275af0ce4336a068ebee72a" prefix=" " category="inline-code"></block> 參數來限制可在儲存設備上建立的 Volume 大小。目前，透過 <block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 驅動程式不支援 Volume 調整大小和 Volume 複寫等 Element 儲存設備功能。這些操作應透過 Element 軟體 Web UI 手動完成。</block>
+  <block id="4da5867cee3391699f45d21e739fcfba" category="paragraph">建立後端時，通常可以指定一組參數。系統管理員無法使用相同的儲存認證和不同的參數集來建立另一個後端。隨著虛擬資源池的引入，這個問題已獲得緩解。虛擬資源池是在後端與 Kubernetes Storage Class 之間引入的抽象層級，以便系統管理員可以定義參數和標籤，這些標籤可透過 Kubernetes Storage Class 作為選擇器，以與後端無關的方式進行參照。您可以透過 Trident 為所有支援的 NetApp 後端定義虛擬資源池。該清單包括 SolidFire、ONTAP 以及 Azure NetApp Files。</block>
+  <block id="a8a1a6a9925675e51ed7911c1fae912f" category="paragraph">Trident 支援調整 NFS、iSCSI 和 FC PV 的大小。這可讓使用者直接透過 Kubernetes 階層調整其 Volume 的大小。所有主要 NetApp 儲存設備平台（包括 ONTAP 和 SolidFire 後端）均支援 Volume 擴充。若要允許日後可能的擴充，請在與 Volume 相關聯的 StorageClass 中，將<block ref="6add71a247c8f4513060920be14857bc" prefix=" " category="inline-code"></block> 設定為<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>。每當需要調整 Persistent Volume 的大小時，請將 Persistent Volume Claim 中的<block ref="02b011e6fe36e26e5f7365ba08bf5a48" prefix=" " category="inline-code"></block> 註解編輯為所需的 Volume 大小。Trident 將會自動處理儲存設備叢集上的 Volume 大小調整。</block>
+  <block id="2aa9dcdbe39d3caaaaa44b5d6fdbbfb4" category="paragraph">使用 ONTAP 和<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>驅動程式時，請使用命令<block ref="5b139f5309999fcf6a4bbc8389cbc865" prefix=" " category="inline-code"></block>將現有 Volume 匯入 Kubernetes 以便由 Trident 代管。匯入 Volume 命令中使用的 PVC YAML 或 JSON 檔案指向一個儲存類別，該儲存類別會將 Trident 識別為資源配置程式。使用 SolidFire 後端時，請確保 Volume 名稱唯一。如果 Volume 名稱重複，請將 Volume Clone 為唯一名稱，以便 Volume 匯入功能能夠區分它們。</block>
+  <block id="c2204904f08a04b859538645cea5ecf2" category="section-title">使用 Element 軟體（SolidFire）後端進行 CHAP 驗證</block>
+  <block id="732539aba4150e16fc78ef4e507767fe" category="paragraph">NetApp 建議部署雙向 CHAP，以確保主機與 Element 軟體後端之間的驗證。Trident 使用包含每個租戶兩個 CHAP 密碼的 secret 物件。安裝 Trident 時，它會管理 CHAP 密碼，並將其儲存在對應 PV 的<block ref="3ddc70b4b408f6dd5bbd5fe7d6008993" prefix=" " category="inline-code"></block> CR 物件中。建立 PV 時， Trident 會使用 CHAP 密碼來啟動 iSCSI 工作階段，並透過 CHAP 與 Element 系統通訊。</block>
+  <block id="64735ea7840f8e3e9b9d2db7ea6616c1" category="paragraph">儲存資源池代表每個後端可用於資源配置的不同位置。對於 ONTAP，這些對應於 SVM 中的 Aggregate。對於 SolidFire，這些對應於系統管理員指定的 QoS 頻段。每個儲存資源池都有一組不同的儲存設備屬性，這些屬性定義了其效能特徵和資料保護特徵。</block>
+  <block id="8cbdb06534edb29586faf0cec8dc5371" category="section-title">26.10.2 版本新增內容</block>
+  <block id="255f1195b8e793231deb449be500caae" category="list-text">修復了由並行<block ref="69be20c1f0963f05d99983274e9232ea" prefix=" " category="inline-code"></block>呼叫所導致的當機問題。</block>
+  <block id="e5e463df138d920b6f063e8868bdb9c5" category="list-text">修正了後端初始化期間僅發現部分可能的 SVM 資料 LIF 的問題，該問題會影響後續的 iSCSI Volume 連線。</block>
+  <block id="61a535dd930f5876df8e767869f99757" category="inline-link-macro">#1162</block>
+  <block id="d4e9eac5745053b10824312c662a4312" category="list-text">修正 Volume 複製中繼資料，使 TridentVolume 在同一後端跨 StorageClasses 進行 Clone 時（包括啟用並行時），記錄所要求的 StorageClass 和 AccessMode （問題 <block ref="93c8d35deec9f7e2bcc138304813a668" category="inline-link-macro-rx"></block>）。</block>
+  <block id="3cfd290946c88890176934b755707efd" category="cell">Element （SolidFire）</block>
+  <block id="8eb9aef7ab30e0a004b542ebb6e6a39a" category="inline-link-macro">設定 Element 軟體後端</block>
+  <block id="b5fb535495e017b203bbcd44f53e3d0b" category="list-text"><block ref="b5fb535495e017b203bbcd44f53e3d0b" category="inline-link-macro-rx"></block></block>
+  <block id="b4e637a382f78a232085108a708c0b24" category="paragraph">了解如何建立及使用 Element 軟體後端（包括支援的 SolidFire 叢集）搭配您的 Trident 安裝。</block>
+  <block id="f23c6ad72073b1fbdb81369efd48d5c8" category="list-text">可管理 Volume 的 SolidFire 叢集管理員或租戶使用者的憑證。</block>
+  <block id="818e47f750a8aace5687ac60e608e5d4" category="paragraph">Trident 支援使用 <block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 驅動程式匯入 Element 軟體 Volume。</block>
 </blocks>

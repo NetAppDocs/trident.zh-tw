@@ -34,10 +34,10 @@ Trident 支援 ONTAP SAN 工作負載的 CHAP 型驗證（使用 `ontap-san`和 
 
 
 
-[[use-chap-authentication-with-netapp-hci-and-solidfire-backends]]
-== 使用CHAP驗證NetApp HCI 搭配不景和SolidFire 不景的後端
+[[use-chap-authentication-with-element-software-solidfire-backends]]
+== 使用 Element 軟體（SolidFire）後端進行 CHAP 驗證
 
-NetApp建議部署雙向CHAP、以確保主機與NetApp HCI 支援功能及SolidFire 支援功能之間的驗證。Trident 使用的是每個租戶包含兩個 CHAP 密碼的秘密物件。安裝 Trident 時、它會管理 CHAP 機密、並將其儲存在相關 PV 的 CR 物件中 `tridentvolume`。建立 PV 時、 Trident 會使用 CHAP 機密來啟動 iSCSI 工作階段、並透過 CHAP 與 NetApp HCI 和 SolidFire 系統通訊。
+NetApp 建議部署雙向 CHAP，以確保主機與 Element 軟體後端之間的驗證。Trident 使用包含每個租戶兩個 CHAP 密碼的 secret 物件。安裝 Trident 時，它會管理 CHAP 密碼，並將其儲存在對應 PV 的 `tridentvolume` CR 物件中。建立 PV 時， Trident 會使用 CHAP 密碼來啟動 iSCSI 工作階段，並透過 CHAP 與 Element 系統通訊。
 
 
 NOTE: 由 Trident 建立的磁碟區不會與任何 Volume 存取群組相關聯。

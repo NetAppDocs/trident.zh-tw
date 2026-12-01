@@ -445,7 +445,7 @@ trident_lun_pool_xyz_randomstring/lun0
 [[element]]
 === 元素
 
-Trident 支援使用驅動程式的 NetApp Element 軟體和 NetApp HCI Volume 匯入 `solidfire-san`。
+Trident 支援使用  `solidfire-san` 驅動程式匯入 Element 軟體 Volume。
 
 
 NOTE: Element驅動程式支援重複的Volume名稱。不過、如果有重複的磁碟區名稱、 Trident 會傳回錯誤。因應措施是複製磁碟區、提供唯一的磁碟區名稱、然後匯入複製的磁碟區。

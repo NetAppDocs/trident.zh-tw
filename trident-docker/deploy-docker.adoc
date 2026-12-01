@@ -153,8 +153,8 @@ curl -fsSL https://get.docker.com/ | sh
 +
 [source, console]
 ----
-wget https://github.com/NetApp/trident/releases/download/v26.10.1/trident-installer-26.10.1.tar.gz
-tar -xf trident-installer-26.10.1.tar.gz
+wget https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz
+tar -xf trident-installer-26.10.2.tar.gz
 cd trident-installer
 ----
 .. 移至 bin 路徑中的位置：

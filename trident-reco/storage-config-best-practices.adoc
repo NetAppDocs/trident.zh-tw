@@ -326,12 +326,6 @@ CHAP驗證（驗證啟動器是否為預定的Volume使用者）僅支援帳戶�
 * https://www.netapp.com/pdf.html?item=/media/10507-tr4639.pdf["設定SolidFire 適用於Linux的功能"^]
 
 
-*《*》NetApp HCI
-
-* https://docs.netapp.com/us-en/hci/docs/hci_prereqs_overview.html["部署先決條件NetApp HCI"^]
-* https://docs.netapp.com/us-en/hci/docs/concept_nde_access_overview.html["存取NetApp部署引擎"^]
-
-
 *應用程式最佳實務做法資訊*
 
 * https://docs.netapp.com/us-en/ontap-apps-dbs/mysql/mysql-overview.html["MySQL ONTAP 的最佳實務做法"^]

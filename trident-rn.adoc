@@ -19,6 +19,31 @@ WARNING: 安裝程式壓縮檔中提供的Linux試用版（tridentctl）二進�
 
 
 
+[[whats-new-in-26-10-2]]
+== 26.10.2 版本新增內容
+
+了解 NetApp Trident 和 Trident Protect 的新特性，包括增強功能、修復和棄用。
+
+
+
+[[trident]]
+=== Trident
+
+
+
+==== 修正
+
+* * Kubernetes* ：
++
+** 修復了由並行 `NodePublish`呼叫所導致的當機問題。
+** 修正了後端初始化期間僅發現部分可能的 SVM 資料 LIF 的問題，該問題會影響後續的 iSCSI Volume 連線。
+** 修正 Volume 複製中繼資料，使 TridentVolume 在同一後端跨 StorageClasses 進行 Clone 時（包括啟用並行時），記錄所要求的 StorageClass 和 AccessMode （問題 link:https://github.com/NetApp/trident/issues/1162["#1162"]）。
+
+
+
+
+
+
 [[whats-new-in-26-10-1]]
 == 26.10.1 版本新增內容
 

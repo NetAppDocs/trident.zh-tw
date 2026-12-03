@@ -67,6 +67,18 @@ WARNING: 安裝程式壓縮檔中提供的Linux試用版（tridentctl）二進�
 
 
 
+[[trident-protect]]
+=== Trident保護
+
+
+
+==== 修正
+
+* 修正了 AppMirrorRelationship （AMR）清理會刪除應用程式 `resourceFilter`所排除之資源的問題。當 AMR 在容錯移轉後設定回 `Established`時，會發生此情況。清理現在會遵循 `resourceFilter`。
+
+
+
+
 [[whats-new-in-26-10]]
 == 26.10 版本新增內容
 

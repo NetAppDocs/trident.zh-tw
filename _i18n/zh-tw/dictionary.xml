@@ -7939,4 +7939,5 @@
   <block id="b4e637a382f78a232085108a708c0b24" category="paragraph">了解如何建立及使用 Element 軟體後端（包括支援的 SolidFire 叢集）搭配您的 Trident 安裝。</block>
   <block id="f23c6ad72073b1fbdb81369efd48d5c8" category="list-text">可管理 Volume 的 SolidFire 叢集管理員或租戶使用者的憑證。</block>
   <block id="818e47f750a8aace5687ac60e608e5d4" category="paragraph">Trident 支援使用 <block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 驅動程式匯入 Element 軟體 Volume。</block>
+  <block id="6560f460feb70e989858da1971306ab4" category="list-text">修正了 AppMirrorRelationship （AMR）清理會刪除應用程式<block ref="a25777d0a6883efb33950a7cd7a8f9b9" prefix=" " category="inline-code"></block>所排除之資源的問題。當 AMR 在容錯移轉後設定回<block ref="072f9734fceb02f516b50d4174ac0f18" prefix=" " category="inline-code"></block>時，會發生此情況。清理現在會遵循<block ref="a25777d0a6883efb33950a7cd7a8f9b9" prefix=" " category="inline-code"></block>。</block>
 </blocks>

@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: trident-use/refresh-nvme-data-lifs.html 
-keywords: Trident, NVMe, NVMe/TCP, data LIF, ONTAP SAN, ASA r2 
+keywords: Trident, NVMe, NVMe TCP, data LIF, ONTAP SAN, ASA r2 
 summary: 設定 Trident 以重新整理已發布 Volume 的 NVMe 資料 LIF。 
 ---
 = 重新整理 NVMe 資料 LIFs

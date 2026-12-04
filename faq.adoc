@@ -447,7 +447,7 @@ Make sure to remove the DP mode or put the volume online before importing the vo
 [[can-i-set-up-snapmirror-for-volumes-through-trident]]
 === 我可以透過 Trident 為磁碟區設定 SnapMirror 嗎？
 
-目前、SnapMirror必須使用ONTAP CLI或OnCommand 《系統管理程式》從外部設定。
+是的。Trident 可以使用  `TridentMirrorRelationship` 資源建立與管理 Volume 層級的 SnapMirror 關係。如需支援的驅動程式與設定指示，請參閱 link:trident-use/vol-volume-replicate.html["使用 SnapMirror 複寫磁碟區"]。SVM 層級的 SnapMirror 複寫必須在 Trident 之外使用 ONTAP 進行設定。
 
 
 

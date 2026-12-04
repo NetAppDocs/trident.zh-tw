@@ -61,11 +61,21 @@ Rwo 、 ROX 、 rwx 、 RWOP
 " 、 `nfs`、 `smb`
 
 |===
+
+
+[[choosing-between-ontap-nas-and-ontap-nas-economy]]
+== 在 `ontap-nas`與 `ontap-nas-economy`之間進行選擇
+
+ `ontap-nas` 驅動程式會為每個 PVC 建立一個專用 FlexVol Volume。 `ontap-nas-economy` 驅動程式會將每個 PVC 建立為 FlexVol Volume 共享的資源池內的一個 qtree。 `qtreesPerFlexvol` 後端選項控制 Trident 放置在每個 FlexVol 中的最大 qtree 數量；預設值為 200，可設定為 50 到 300。
+
+由於多個 PVC 共享每個 FlexVol `ontap-nas-economy`，因此該驅動程式可以支援比每個 PVC 建立一個 ONTAP Volume 的環境更多的 PVC。這就是「持續性 Volume 使用數量高於支援的 ONTAP Volume 限制」的含義：請求的 PVC 數量將超過 FlexVol Volume 的 ONTAP 限制，而不是儲存容量或 ONTAP 限制本身增加。經濟型資源池仍然使用 FlexVol Volume 和 qtree，並主旨於各自的 ONTAP 限制。
+
+當預期的 PVC 數量使每個 PVC 擁有專用 FlexVol 變得不切實際，且 NFS 或 SMB 符合您的需求時，請選擇 `ontap-nas-economy`。當您需要為每個 PVC 提供專用 FlexVol，或需要對每個 PVC 的 FlexVol 層級設定與作業進行控制時，請使用 `ontap-nas`。使用 `ontap-nas-economy`時，FlexVol 層級的設定與作業將由該 FlexVol 中的 qtree 共享。在選擇 economy 驅動程式之前，請審查link:../trident-reco/integrate-trident.html["Trident 與 Kubernetes 整合"]中的功能差異與限制。
+
 [WARNING]
 ====
-* 使用 `ontap-san-economy` 只有持續磁碟區使用量計數預期會高於 link:https://docs.netapp.com/us-en/ontap/volumes/storage-limits-reference.html["支援的 ONTAP Volume 限制"^]。
-* 使用 `ontap-nas-economy` 只有持續磁碟區使用量計數預期會高於 link:https://docs.netapp.com/us-en/ontap/volumes/storage-limits-reference.html["支援的 ONTAP Volume 限制"^] 和 `ontap-san-economy` 無法使用驅動程式。
-* 請勿使用 `ontap-nas-economy` 如果您預期需要資料保護、災難恢復或行動性、
+* 僅當預期 PVC 數量將超過支援的 ONTAP Volume 限制時，才使用 `ontap-nas-economy`。請參閱上述說明與link:https://docs.netapp.com/us-en/ontap/volumes/storage-limits-reference.html["支援的 ONTAP Volume 限制"^]。
+* 如果您預計需要資料保護、災難恢復或移動性，請勿使用 `ontap-nas-economy`。
 * ONTAP NAS 驅動程式不支援 ONTAP Volume 自動調整規模。如需支援的 SAN 驅動程式與組態詳細資訊，請參閱 link:ontap-autosize.html["設定 ONTAP Volume 自動調整規模"]。
 
 

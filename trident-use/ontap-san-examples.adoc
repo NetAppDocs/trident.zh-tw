@@ -68,7 +68,7 @@ NOTE: 如果您使用的是「 vsadmin 」認證，則必須是 SVM 的認 `mana
 | 《chapInitiator機密》 | CHAP啟動器密碼。如果是"useCHAP=true"、則為必要項目 | " 
 
 
-| 《標籤》 | 套用到磁碟區的任意JSON-格式化標籤集 | " 
+| 《標籤》 | 套用於 ONTAP 儲存系統上 Volume 的任意 JSON 格式標籤集。這些是儲存 Volume 標籤，而不是 PersistentVolume（PV）上的 Kubernetes 標籤。 | " 
 
 
 | 《chapTargetInitiator機密》 | CHAP目標啟動器機密。如果是"useCHAP=true"、則為必要項目 | " 
@@ -109,17 +109,17 @@ NOTE: 當 SVM 中的彙總更新時，Trident 會自動輪詢 SVM 並更新，�
 
 *不要指定 ASA r2 系統*。
 
-*請勿指定何時 `useBalancedPlacement`設定為 `true`。*
+*請勿指定何時 `useBalancedPlacement`設定為 `"true"`。*
  a| 
 "
 
 
 
 | `useBalancedPlacement`  a| 
-將新 Volume 的彙總選擇委託給 ONTAP [布林值]。需要 ONTAP 9.19.1 或更新版本，且 `useREST`設定為 `true`。不能與 `aggregate`組合使用。
+將新 Volume 的彙總選擇委託給 ONTAP。設定為字串 `"true"`即可啟用。需要 ONTAP 9.19.1 或更新版本，且 `useREST`設定為 `true`。無法與 `aggregate`組合使用。
 
 請參考 link:ontap-balanced-placement.html["使用 ONTAP 後端進行均衡放置"] 以了解需求和範例。
-| 「假」 
+| `"false"` 
 
 
 | 「限制Aggregateusage」 | 如果使用率高於此百分比、則無法進行資源配置。如果您使用 Amazon FSX for NetApp ONTAP 後端、請勿指定 `limitAggregateUsage`。提供的 `fsxadmin`和 `vsadmin`不包含使用 Trident 擷取彙總使用量並加以限制所需的權限。*不要指定 ASA r2 系統*。 | ""（預設不強制執行） 
@@ -435,7 +435,7 @@ managementLIF: 10.0.0.1
 svm: svm_iscsi
 username: vsadmin
 password: <password>
-useBalancedPlacement: true
+useBalancedPlacement: "true"
 ----
 ====
 .NVMe / TCP 範例

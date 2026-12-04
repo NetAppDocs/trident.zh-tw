@@ -56,7 +56,7 @@ NOTE: NetApp 建議您保護 FlexVol 所在的 SVM ，並與另一個 SVM 建立
 [[svm-replication-and-recovery]]
 == SVM 複寫與還原
 
-Trident 無法設定複寫關係、不過儲存管理員可以使用 https://docs.netapp.com/us-en/ontap/data-protection/snapmirror-svm-replication-concept.html["ONTAP SnapMirror"^]複寫 SVM 。
+Trident 不設定 SVM 層級的 SnapMirror 複寫關係。儲存管理員必須使用 https://docs.netapp.com/us-en/ontap/data-protection/snapmirror-svm-replication-concept.html["ONTAP SnapMirror"^]來複寫 SVM。
 
 發生災難時、您可以啟動SnapMirror目的地SVM、開始提供資料服務。系統還原時、您可以切換回主要系統。
 
@@ -75,7 +75,7 @@ Trident 無法設定複寫關係、不過儲存管理員可以使用 https://doc
 
 您可以使用 link:https://docs.netapp.com/us-en/ontap/data-protection/snapmirror-svm-replication-workflow-concept.html["ONTAP ： SnapMirror SVM 複寫"^] 建立 SVM 複寫關係。
 
-SnapMirror 可讓您設定選項、以控制要複寫的內容。您需要知道您在進行預先設定時所選擇<<使用 Trident 進行 SVM 恢復>>的選項。
+SnapMirror 允許您設定選項來控制要複寫的內容。請記錄您選擇的選項，因為它們會影響<<使用 Trident 進行 SVM 恢復>>。
 
 * link:https://docs.netapp.com/us-en/ontap/data-protection/replicate-entire-svm-config-task.html["-identity 保留為真"^] 複寫整個 SVM 組態。
 * link:https://docs.netapp.com/us-en/ontap/data-protection/exclude-lifs-svm-replication-task.html["-discard 配置網路"^] 不包括生命和相關的網路設定。
@@ -91,7 +91,7 @@ Trident 不會自動偵測 SVM 故障。發生災難時、管理員可以手動�
 
 .步驟
 . 取消已排程和持續的 SnapMirror 傳輸、中斷複寫關係、停止來源 SVM 、然後啟動 SnapMirror 目的地 SVM 。
-. 如果您指定 `-identity-preserve false` 或 `-discard-config network` 設定 SVM 複寫時、請更新 `managementLIF` 和 `dataLIF` 在 Trident 後端定義檔案中。
+. 如果您在設定 SVM 複寫時指定了 `-identity-preserve false`或 `-discard-configs network`，請更新 Trident 後端定義檔中的 `managementLIF`和 `dataLIF`。
 . 確認 `storagePrefix` 存在於 Trident 後端定義檔案中。此參數無法變更。省略 `storagePrefix` 將導致後端更新失敗。
 . 更新所有必要的後端、以反映新的目的地 SVM 名稱、使用：
 +
@@ -99,7 +99,7 @@ Trident 不會自動偵測 SVM 故障。發生災難時、管理員可以手動�
 ----
 ./tridentctl update backend <backend-name> -f <backend-json-file> -n <namespace>
 ----
-. 如果您指定 `-identity-preserve false` 或 `discard-config network`、您必須退回所有應用程式 Pod 。
+. 如果您指定了 `-identity-preserve false`或 `-discard-configs network`，請重新啟動應用程式 pod，以便它們使用目的地 SVM 的網路組態重新連線。
 +
 
 NOTE: 如果您指定 `-identity-preserve true`、則當目的地 SVM 啟動時、 Trident 所佈建的所有磁碟區都會開始提供資料。
@@ -108,15 +108,60 @@ NOTE: 如果您指定 `-identity-preserve true`、則當目的地 SVM 啟動時�
 
 
 
+[[planned-migration-using-svm-dr]]
+=== 使用 SVM-DR 進行計劃移轉
+
+使用此工作流程，透過 SVM-DR 關係將 Trident 代管的 NFS 或 iSCSI 工作負載移轉至目的地 ONTAP 陣列。SVM 複寫和切換是在 ONTAP 中設定與執行；Trident 不會建立或啟動 SVM-DR 關係。
+
+此工作流程適用於下列 Trident 驅動程式：
+
+[cols="1,2,2"]
+|===
+| 傳輸協定 | 標準驅動程式 | 經濟型驅動程式 
+
+
+| NFS | `ontap-nas`（每個 PVC 一個 FlexVol） | `ontap-nas-economy`（共享的 FlexVols 中的 qtree） 
+
+
+| iSCSI | `ontap-san` （每個 PVC 一個位於 FlexVol 中的 LUN） | `ontap-san-economy`（共享的 FlexVols 中的多個 LUN） 
+|===
+.開始之前
+* 確認來源 ONTAP 系統和目的地 ONTAP 系統均符合 SVM-DR 的 ONTAP 要求，並且已建立對等連線且彼此可達。依照 link:https://docs.netapp.com/us-en/ontap/data-protection/snapmirror-svm-replication-workflow-concept.html["ONTAP SVM 複寫工作流程"^] 設定關係。
+* 如<<SVM 複寫與還原>>所述，為每個 SVM 建立一個獨立的 Trident 後端。保留現有的後端組態，包括 `storagePrefix`；Trident 不允許在建立後端之後變更 `storagePrefix`。
+* 決定是否使用 `-identity-preserve true`或 `-identity-preserve false`。使用 `-identity-preserve false`或 `-discard-configs network`時，計劃在啟動後更新後端 LIF 並重新啟動應用程式 pod。
+* 確認工作節點可以存取目的地 NFS 或 iSCSI 資料 LIF。對於 iSCSI，也要驗證目的地路徑和 CHAP 組態是否可以從節點存取。
+
+
+.步驟
+. 根據應用程式的恢復要求，使應用程式的寫入和工作負載靜默或停止。
+. 在 ONTAP 中，執行最終 SnapMirror 更新並按計劃切換到目的地 SVM。請遵循 ONTAP 工作流程以取得確切的 ONTAP 命令和檢查步驟。
+. 目的地 SVM 作用中後，更新 Trident 後端定義以使用目的地 SVM。如果您指定了 `-identity-preserve false`或 `-discard-configs network`，也請更新 `managementLIF`和 `dataLIF`。保留現有的 `storagePrefix`。
++
+對於使用  `tridentctl` 代管的後端，請使用下列項目更新：
+
++
+[listing]
+----
+./tridentctl update backend <backend-name> -f <backend-json-file> -n <namespace>
+----
++
+對於由 `TridentBackendConfig`代管的後端，請改為更新並套用該資源。
+
+. 確認後端為線上。例如，使用  `tridentctl get backend -n <namespace>` 或檢查相應的  `TridentBackendConfig` 狀態。
+. 驗證現有 PVC 是否仍綁定，以及應用程式是否可以讀取和寫入其資料。在恢復工作負載之前，確認 NFS 裝載或 iSCSI 會話使用目的地 SVM。
+. 如果您指定了 `-identity-preserve false`或 `-discard-configs network`，請在確認目的地路徑可用後重新啟動應用程式 pod。
+
+
+繼續使用現有由 Trident 代管的 Volume 時，請勿將複寫的 Volume 匯入為新的 PVC。若要進行災難容錯移轉或容錯回復，請與 ONTAP 系統管理員協調 SnapMirror 重新同步與 SVM 啟動，然後視需要將 Trident 後端更新為作用中的 SVM。
+
+
+
 [[volume-replication-and-recovery]]
 == Volume 複寫與還原
 
-Trident 無法設定 SnapMirror 複寫關係、不過儲存管理員可以使用link:https://docs.netapp.com/us-en/ontap/data-protection/snapmirror-disaster-recovery-concept.html["ONTAP SnapMirror 複寫與還原"^]複寫 Trident 建立的磁碟區。
+Trident 支援使用 `TridentMirrorRelationship`資源來建立與管理 Volume 層級的 SnapMirror 關係。如需支援的驅動程式、需求與程序，請參閱link:../trident-use/vol-volume-replicate.html["使用 SnapMirror 複寫磁碟區"]。
 
-然後，您可以使用將恢復的卷導入 Trident link:../trident-use/vol-import.html["tridentctl Volume 匯入"]。
-
-
-NOTE: 此  `ontap-san-economy` 驅動程式支援磁碟區匯入。使用此  `ontap-nas-economy` 驅動程式匯入 Qtree 是一項技術預覽功能，不支援在生產環境中使用。此  `ontap-nas-flexgroup` 驅動程式不支援匯入。如需詳細資訊，請參閱 link:../trident-use/vol-import.html["匯入 Trident Volume"]。
+如需 SVM 層級的災難恢復，請參閱 <<SVM 複寫與還原>>。在儲存層級恢復工作流程之後，您可以使用 link:../trident-use/vol-import.html["匯入 Trident Volume"] 將支援的 Volume 匯入 Trident。Volume 匯入支援使用  `ontap-nas`、 `ontap-nas-flexgroup`、 `ontap-san` 和  `ontap-san-economy`。使用  `ontap-nas-economy` 進行 qtree 匯入是一項技術預覽功能，不支援在生產環境中使用。如需驅動程式特定的詳細資訊和程序，請參閱 link:../trident-use/vol-import.html["匯入 Trident Volume"]。
 
 
 

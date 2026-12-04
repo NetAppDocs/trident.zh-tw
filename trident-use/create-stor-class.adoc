@@ -37,6 +37,20 @@ parameters:
 allowVolumeExpansion: true
 volumeBindingMode: Immediate
 ----
+對於 RHEL 或 RHCOS 工作節點上的 iSCSI 持久性 Volume，請將 `discard`裝載選項新增至 StorageClass，以啟用即時空間回收：
+
+[source, yaml]
+----
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: ontap-san-discard
+provisioner: csi.trident.netapp.io
+mountOptions:
+  - discard
+parameters:
+  backendType: "ontap-san"
+----
 如需儲存類別如何與互動的詳細資訊 `PersistentVolumeClaim`、以及控制 Trident 配置磁碟區的參數、請參閱link:../trident-reference/objects.html["Kubernetes和Trident物件"]。
 
 

@@ -55,6 +55,8 @@ Trident 透過提高多個儲存驅動程式之間的並行性來增強控制器
 * 「olidfire - san」
 
 
+ `ontap-nas-economy` 和  `ontap-san-economy` 的並行支援在 Trident 26.02 中以技術預覽形式引入，並在 Trident 26.06 中正式上市。在 Trident 26.10 中，兩個驅動程式均以 GA 狀態支援並行功能。請使用 <<enable-controller-scalability,啟用控制器擴充性>> 中說明的全域  `enableConcurrency` 選項來啟用此功能；無個別的每個驅動程式設定。
+
 [NOTE]
 ====
 The `google-cloud-netapp-volumes`和 `google-cloud-netapp-volumes-san`驅動程式不同。Trident 僅支援 `google-cloud-netapp-volumes`。請勿在後端配置或範例中使用 `google-cloud-netapp-volumes-san`。

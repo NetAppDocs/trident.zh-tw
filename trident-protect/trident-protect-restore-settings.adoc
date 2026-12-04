@@ -131,11 +131,29 @@ storageClassMapping:
 [[supported-annotations]]
 == 支持的註釋
 
-本節列出了系統中支援配置各種行為的註解。如果使用者未明確設定註解，系統將使用預設值。
+本節列出用於設定系統中各種行為的支援註解。請將它們新增至適用自訂資源上的 `metadata.annotations`之下。如果未明確設定註解，系統將使用預設值。
 
-[cols="1,1,3,1"]
+[cols="1,1,4,2"]
 |===
 | 註釋 | 類型 | 說明 | 預設值 
+
+
+| protect.trident.netapp.io/delete-exclusion-list-add | 字串 | 除了內建的排除項目之外，要從 ResourceDelete 中排除（即防止被刪除）的以逗號分隔的 `group/Kind` 項目。對於核心 API 類型，請使用 `Kind` 或 `/Kind`。適用於 `BackupInplaceRestore`、 `SnapshotInplaceRestore`、 `ReplicateSnapshotRestore`、 `ShutdownSnapshot` 和 `AppMirrorRelationship`。 | 未設定 
+
+
+| protect.trident.netapp.io/delete-exclusion-list-remove | 字串 | 以逗號分隔的 `group/Kind`項目，要從 ResourceDelete 排除清單中移除，以允許刪除這些類型。例如， `route.openshift.io/Route`。對於核心 API 類型，請使用 `Kind`或 `/Kind`。適用於 `BackupInplaceRestore`、 `SnapshotInplaceRestore`、 `ReplicateSnapshotRestore`、 `ShutdownSnapshot`和 `AppMirrorRelationship`。 | 未設定 
+
+
+| protect.trident.netapp.io/restore-namespace-annotations-exclusion-add | 字串 | 以逗號分隔的命名空間註釋鍵，用於排除在還原期間從歸檔中複製。適用於 `BackupRestore`、 `SnapshotRestore`、 `BackupInplaceRestore`、 `SnapshotInplaceRestore`、 `ReplicateSnapshotRestore`和 `AppMirrorRelationship`。 | 未設定 
+
+
+| protect.trident.netapp.io/restore-namespace-annotations-exclusion-remove | 字串 | 以逗號分隔的命名空間註釋鍵，即使原本會被排除，也要進行還原。適用於 `BackupRestore`、 `SnapshotRestore`、 `BackupInplaceRestore`、 `SnapshotInplaceRestore`、 `ReplicateSnapshotRestore`和 `AppMirrorRelationship`。 | 未設定 
+
+
+| protect.trident.netapp.io/restore-skip-all-namespace-annotations | 字串 | 設定為 `"true"` 以在還原期間跳過從歸檔複製所有命名空間註解。適用於 `BackupRestore`、 `SnapshotRestore`、 `BackupInplaceRestore`、 `SnapshotInplaceRestore`、 `ReplicateSnapshotRestore`和 `AppMirrorRelationship`。 | 未設定 
+
+
+| protect.trident.netapp.io/restore-skip-all-namespace-labels | 字串 | 設定為 `"true"` 以在還原期間跳過從歸檔複製所有命名空間標籤。適用於 `BackupRestore`、 `SnapshotRestore`、 `BackupInplaceRestore`、 `SnapshotInplaceRestore`、 `ReplicateSnapshotRestore`和 `AppMirrorRelationship`。 | 未設定 
 
 
 | protected.trident.netapp.io/data-mover-timeout-sec | 字串 | 允許資料移動設備操作停止的最長時間（以秒為單位）。 | “300” 

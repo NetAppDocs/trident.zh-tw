@@ -389,7 +389,6 @@ metadata:
 provisioner: csi.trident.netapp.io
 parameters:
   backendType: "ontap-nas"
-  media: "ssd"
   provisioningType: "thin"
   snapshots: "true"
 mountOptions:
@@ -407,7 +406,7 @@ mountOptions:
 | 屬性 | 類型 | 價值 | 優惠 | 申請 | 支援者 
 
 
-| 媒體1^ | 字串 | HDD、混合式、SSD | 資源池包含此類型的媒體、混合式表示兩者 | 指定的媒體類型 | ONTAP-NAS、ONTAP-NAS-經濟型、ONTAP-NAS-flexgroup、ONTAP-SAN、solidfire-san 
+| 媒體1^ | 字串 | HDD、混合式、SSD | 資源池宣告此媒體類型； `hybrid` 表示同時包含 HDD 和 SSD | 用於篩選符合條件的資源池的可選媒體類型 | ONTAP-NAS、ONTAP-NAS-經濟型、ONTAP-NAS-flexgroup、ONTAP-SAN、solidfire-san 
 
 
 | 資源配置類型 | 字串 | 纖薄、厚實 | Pool支援此資源配置方法 | 指定的資源配置方法 | 厚：全ONTAP 是邊、薄：全ONTAP 是邊、邊、邊、邊、邊、邊、邊、邊、邊、邊、邊 

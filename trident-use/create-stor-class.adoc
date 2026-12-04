@@ -19,7 +19,11 @@ summary: 您可以設計 Kubernetes StorageClass 檔案、並建立 StorageClass
 [[configure-a-kubernetes-storageclass-object]]
 == 設定 Kubernetes StorageClass 物件
 
-會 https://kubernetes.io/docs/concepts/storage/storage-classes/["Kubernetes StorageClass 物件"^]將 Trident 識別為該類別所使用的資源配置程式、並指示 Trident 如何資源配置 Volume 。例如：
+此 https://kubernetes.io/docs/concepts/storage/storage-classes/["Kubernetes StorageClass 物件"^] 將 Trident 識別為資源配置程式，並指定 Trident 應如何資源配置 Volume。
+
+此  `media` 參數為選用，包含 NAS 驅動程式。指定時，它會將儲存設備資源池篩選為宣告所要求媒體類型（(`hdd`、 `hybrid` 或  `ssd`）的資源池。資源池也必須符合其他 StorageClass 要求。如果沒有資源池符合所有要求，Trident 將無法資源配置 Volume。除非您需要依媒體類型篩選資源池，否則請省略  `media`。
+
+以下範例未指定 `media`：
 
 [source, yaml]
 ----
@@ -33,7 +37,6 @@ mountOptions:
   - nolock
 parameters:
   backendType: "ontap-nas"
-  media: "ssd"
 allowVolumeExpansion: true
 volumeBindingMode: Immediate
 ----

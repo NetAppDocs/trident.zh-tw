@@ -171,7 +171,7 @@ volumeBindingMode: Immediate
 | 屬性 | 類型 | 價值 | 優惠 | 申請 | 支援者 
 
 
-| 媒體1^ | 字串 | HDD、混合式、SSD | 資源池包含此類型的媒體、混合式表示兩者 | 指定的媒體類型 | ONTAP-NAS、ONTAP-NAS-經濟型、ONTAP-NAS-flexgroup、ONTAP-SAN、solidfire-san 
+| 媒體1^ | 字串 | HDD、混合式、SSD | 資源池宣告此媒體類型； `hybrid` 表示同時包含 HDD 和 SSD | 用於篩選符合條件的資源池的可選媒體類型 | ONTAP-NAS、ONTAP-NAS-經濟型、ONTAP-NAS-flexgroup、ONTAP-SAN、solidfire-san 
 
 
 | 資源配置類型 | 字串 | 纖薄、厚實 | Pool支援此資源配置方法 | 指定的資源配置方法 | 厚：全ONTAP 是邊、薄：全ONTAP 是邊、邊、邊、邊、邊、邊、邊、邊、邊、邊、邊 
@@ -196,6 +196,8 @@ ontap-nas、ontap-nas-economy、ontap-nas-flexgroup、ontap-san、solidfire-san�
 ^1^：ONTAP Select 不受支援
 
 在大多數情況下、所要求的值會直接影響資源配置、例如、要求完整資源配置會導致資源配置較為密集的Volume。不過、元素儲存資源池會使用其提供的IOPS下限和上限來設定QoS值、而非所要求的值。在此情況下、要求的值僅用於選取儲存資源池。
+
+此 `media` 屬性為選用，包括 NAS 驅動程式。指定時，除了其他要求的屬性外，它還會依媒體類型篩選資源池。如果沒有資源池符合所有要求的屬性， Trident 將無法資源配置 Volume。除非您需要依媒體類型篩選資源池，否則請省略 `media`。
 
 理想情況下、您可以單獨使用「屬性」來建構儲存設備的品質、以滿足特定類別的需求。Trident會自動探索並選取符合您指定「屬性」的_all_儲存集區。
 

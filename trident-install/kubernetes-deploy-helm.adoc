@@ -54,7 +54,7 @@ summary: 您可以部署 Trident 運算子、並使用 Helm 安裝 Trident 。�
 ----
 helm repo add netapp-trident https://netapp.github.io/trident-helm-chart
 ----
-. 使用  `helm install` 並為您的部署指定一個名稱，如下例所示，其中  `100.2610.0` 是您要安裝的 Trident 版本。
+. 使用 `helm install` 並為您的部署指定名稱。下列範例使用適用於 Trident 26.10 的 Helm chart 版本 `100.2610.0`。
 +
 [listing]
 ----
@@ -89,7 +89,7 @@ NOTE: 如果您已經為Trident建立命名空間、則「-cree-namespacre」參
 在命令列上指定置換。
 
 |===
-例如，若要變更  `debug` 的預設值，請執行下列命令，其中  `100.2610.0` 是您要安裝的 Trident 版本：
+例如，若要變更  `debug` 的預設值，請使用適用於 Trident 26.10 的 Helm chart 版本  `100.2610.0` 執行下列命令：
 
 [listing]
 ----

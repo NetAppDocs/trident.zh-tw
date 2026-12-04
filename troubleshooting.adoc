@@ -15,7 +15,7 @@ summary: 請使用此處提供的指標來疑難排解您在安裝和使用 Trid
 請使用此處提供的指標來疑難排解您在安裝和使用 Trident 時可能遇到的問題。
 
 
-NOTE: 如需 Trident 的說明，請使用建立支援服務組合 `tridentctl logs -a -n trident`，並將其傳送至 NetApp 支援部門。
+NOTE: 如需 Trident 的協助，請執行 `tridentctl logs -a -n trident`來建立支援套裝組合。將套裝組合附加到您的支援案例，或將其提供給您的 NetApp 支援代表。若要開啟案例，請聯絡link:https://www.netapp.com/company/contact-us/support/["NetApp支援"^]。
 
 
 
@@ -184,11 +184,13 @@ kubectl patch torc <trident-orchestrator-name> --type=merge -p '{"spec":{"wipeou
 --
 .掌舵
 --
-若要解除安裝 Trident 並使用 Helm 完全移除客戶需求日：
+在 Helm 安裝後徹底移除 Trident 及其 CRD：
 
 [listing]
 ----
-kubectl patch torc trident --type=merge -p '{"spec":{"wipeout":["crds"],"uninstall":true}}'
+helm ls -n trident
+helm uninstall <release-name> -n trident
+tridentctl obliviate crd
 ----
 --
 .<code>tridentctl</code>

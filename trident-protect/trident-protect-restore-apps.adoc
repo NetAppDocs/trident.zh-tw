@@ -21,6 +21,7 @@ summary: 您可以使用Trident Protect 從快照或備份中還原您的應用�
 * 當您還原應用程式時，為應用程式設定的所有執行掛鉤都會隨應用程式一起還原。如果存在還原後執行掛鉤，則會在還原作業中自動執行。
 * 對於 qtree 卷，支援從備份還原到其他命名空間或原始命名空間。但是，對於 qtree 卷，不支援從快照還原到其他命名空間或原始命名空間。
 * 您可以使用進階設定來自訂恢復操作。欲了解更多信息，請參閱 link:../trident-protect/trident-protect-restore-settings.html["使用進階Trident Protect 恢復設定"]。
+* 您可以在還原自訂資源上使用註解，以控制資源刪除以及要還原哪些命名空間註解或標籤。如需詳細資訊與支援的自訂資源，請參閱link:../trident-protect/trident-protect-restore-settings.html#supported-annotations["支持的註釋"]。
 * 若要從歸檔中復原特定的 KubeVirt 虛擬機器 (VM) 而不還原所有命名空間資源，請使用復原 CR 上的 `includedVirtualMachines`欄位。有關支援的 CR、欄位參考和 YAML 範例，請參閱link:trident-protect-kubevirt-vms.html["使用 Trident Protect 保護 KubeVirt 虛擬機器"]。
 
 
